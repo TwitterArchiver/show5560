@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2120660824045789685",
+    "created_at": "2026-11-13T05:09:16.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T06:09:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121108110773539233"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1666332990018838529",
+          "start": 0,
+          "username": "yuqing936210"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121108110773539233",
+    "in_reply_to_user_id": "1666332990018838529",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120660824045789685",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuqing936210 好可爱🥰"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11145,
+        "height": 720,
+        "media_key": "13_2120660767649218560",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120660767649218560/img/fQbf7KQlCWQEwkN5.jpg",
+        "public_metrics": {
+          "view_count": 29260
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120660767649218560/vid/avc1/480x270/TwIzGJVDy-onSSpW.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120660767649218560/vid/avc1/640x360/TCc9Rk4QvwHv_Tph.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120660767649218560/vid/avc1/1280x720/baiOao9yf-Rx74W_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120660767649218560/pl/Yw1amp-cQfJsSzhB.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2120660824045789685",
+        "created_at": "2026-11-13T05:09:16.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:09:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121108110773539233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1666332990018838529",
+              "start": 0,
+              "username": "yuqing936210"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121108110773539233",
+        "in_reply_to_user_id": "1666332990018838529",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120660824045789685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuqing936210 好可爱🥰"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120660767649218560"
+          ]
+        },
+        "author_id": "1666332990018838529",
+        "conversation_id": "2120660824045789685",
+        "created_at": "2026-11-11T23:31:55.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T00:31:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120660824045789685"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 0,
+              "tag": "LimbusCompany"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7lKgmb09RR",
+              "end": 38,
+              "expanded_url": "https://x.com/yuqing936210/status/2120660824045789685/video/1",
+              "media_key": "13_2120660767649218560",
+              "start": 15,
+              "url": "https://t.co/7lKgmb09RR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120660824045789685",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2120660767649218560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1186,
+          "impression_count": 53437,
+          "like_count": 7343,
+          "quote_count": 11,
+          "reply_count": 20,
+          "retweet_count": 901
+        },
+        "reply_settings": "everyone",
+        "text": "#LimbusCompany https://t.co/7lKgmb09RR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121108110773539233",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10387,
+          "following_count": 1731,
+          "like_count": 41130,
+          "listed_count": 21,
+          "media_count": 5493,
+          "tweet_count": 20051
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-07T06:35:35.000Z",
+        "description": "✨✨✨✨🥰🥰🥰🌝🌝🌝💦💦🌈🌈🌈♭♭♭😋😘😘😘😘👣👣👣👣👹👹👹🦕🦕🦕🦕💦🦧🦧🦧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yuqing1029.straw.page",
+                "end": 23,
+                "expanded_url": "https://yuqing1029.straw.page",
+                "start": 0,
+                "url": "https://t.co/HrnjZGidHD"
+              }
+            ]
+          }
+        },
+        "id": "1666332990018838529",
+        "is_identity_verified": false,
+        "location": "german",
+        "most_recent_tweet_id": "2120660824045789685",
+        "name": "ゆきん雨柠yuqing",
+        "pinned_tweet_id": "2111494409325777406",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1666332990018838529/1778343910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1873362863194099712/qy9likaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2511,
+          "following_count": 49,
+          "like_count": 9140,
+          "listed_count": 8,
+          "media_count": 305,
+          "tweet_count": 2902
+        },
+        "url": "https://t.co/HrnjZGidHD",
+        "username": "yuqing936210",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

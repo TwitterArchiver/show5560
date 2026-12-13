@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2112128617589486028",
+    "created_at": "2026-10-19T11:10:13.000Z",
+    "display_text_range": [
+      15,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T12:10:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112139250410176850"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1296574687820918784",
+          "start": 0,
+          "username": "nekoeroeromon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112139250410176850",
+    "in_reply_to_user_id": "1296574687820918784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112133170909139148",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nekoeroeromon 对的对的\n你就说这有没有力量吧（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2112128617589486028",
+        "created_at": "2026-10-19T11:10:13.000Z",
+        "display_text_range": [
+          15,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112139250410176850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1296574687820918784",
+              "start": 0,
+              "username": "nekoeroeromon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112139250410176850",
+        "in_reply_to_user_id": "1296574687820918784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112133170909139148",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekoeroeromon 对的对的\n你就说这有没有力量吧（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1296574687820918784",
+        "conversation_id": "2112128617589486028",
+        "created_at": "2026-10-19T10:46:04.000Z",
+        "display_text_range": [
+          10,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:46:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112133170909139148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112133170909139148",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112128617589486028",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 最后一个的面包力量好像哪里不对"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112139250410176850",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9339,
+          "following_count": 1724,
+          "like_count": 39950,
+          "listed_count": 21,
+          "media_count": 4582,
+          "tweet_count": 18558
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-20T22:28:01.000Z",
+        "description": "推特气人网友/ow六六长期钻石/是个人，想做个人/瞎说大实话/谎话宣传一百遍就变成真相，声音呐喊百万遍才成为意见/没有英雄从天而降 只有凡人挺身而出",
+        "id": "1296574687820918784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112133170909139148",
+        "name": "社畜猫/马斯克来扣我版本",
+        "pinned_tweet_id": "2108345530221003121",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108133921980620801/4fjcCQRw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 757,
+          "like_count": 1267,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 175
+        },
+        "url": "",
+        "username": "nekoeroeromon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

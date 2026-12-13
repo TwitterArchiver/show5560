@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122715226600796573",
+    "created_at": "2026-11-17T17:46:18.000Z",
+    "display_text_range": [
+      11,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T18:46:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122748175283060919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "994208371040337921",
+          "start": 0,
+          "username": "litztsong"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122748175283060919",
+    "in_reply_to_user_id": "994208371040337921",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122715226600796573",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@litztsong 什么叫做反跨跨女？！\n我怎么有点听不懂中文了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122714990583148544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVmCY0a8AAhey9.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122714990583140352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVmCY0a0AApJq9.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122715226600796573",
+        "created_at": "2026-11-17T17:46:18.000Z",
+        "display_text_range": [
+          11,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:46:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122748175283060919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "994208371040337921",
+              "start": 0,
+              "username": "litztsong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122748175283060919",
+        "in_reply_to_user_id": "994208371040337921",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122715226600796573",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@litztsong 什么叫做反跨跨女？！\n我怎么有点听不懂中文了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122714990583148544",
+            "3_2122714990583140352"
+          ]
+        },
+        "author_id": "994208371040337921",
+        "conversation_id": "2122715226600796573",
+        "created_at": "2026-11-17T15:35:22.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:34:28.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122715000091652574",
+          "2122715226600796573"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YFGAUoWKOA",
+              "end": 59,
+              "expanded_url": "https://x.com/litztsong/status/2122715226600796573/photo/1",
+              "media_key": "3_2122714990583148544",
+              "start": 36,
+              "url": "https://t.co/YFGAUoWKOA"
+            },
+            {
+              "display_url": "pic.x.com/YFGAUoWKOA",
+              "end": 59,
+              "expanded_url": "https://x.com/litztsong/status/2122715226600796573/photo/2",
+              "media_key": "3_2122714990583140352",
+              "start": 36,
+              "url": "https://t.co/YFGAUoWKOA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122715226600796573",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122714990583148544"
+          },
+          {
+            "media_key": "3_2122714990583140352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 928,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哎呦呦\n反跨跨女\n这年头怎么X上尽是比我还魔怔的人\n一瞬被block了 https://t.co/YFGAUoWKOA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122748175283060919",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10465,
+          "following_count": 1733,
+          "like_count": 41423,
+          "listed_count": 21,
+          "media_count": 5642,
+          "tweet_count": 20286
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-09T13:32:01.000Z",
+        "description": "mentally challenged(schizo)/paliperidone&quetiapine user/ASD/local in Shanghai/anti-imperialism/leftoid/ee&medical enthusiast/lacrimose/misanthropic(sometimes)",
+        "id": "994208371040337921",
+        "is_identity_verified": false,
+        "location": "Shanghai, china",
+        "most_recent_tweet_id": "2122741787743936752",
+        "name": "litz tsong（利兹）🏳️‍🌈🏳‍⚧",
+        "pinned_tweet_id": "2122319853675741645",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/994208371040337921/1755939838",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1465633050566402056/PVc-1Z7d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3467,
+          "following_count": 2158,
+          "like_count": 3624,
+          "listed_count": 17,
+          "media_count": 1776,
+          "tweet_count": 14956
+        },
+        "url": "",
+        "username": "litztsong",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122895142952804782",
+    "created_at": "2026-11-18T06:47:15.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:47:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122944707718234336"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1739391734491086848",
+          "start": 0,
+          "username": "IXXA00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122944707718234336",
+    "in_reply_to_user_id": "1739391734491086848",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122895142952804782",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@IXXA00 美丽捏🥰"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9378,
+        "height": 1920,
+        "media_key": "13_2122895084467425280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122895084467425280/img/Ib0kKoAeowkEv4Ky.jpg",
+        "public_metrics": {
+          "view_count": 147
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122895084467425280/vid/avc1/320x568/jZo6xPhQ6p4pxp-m.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122895084467425280/vid/avc1/480x852/MDhGg_yHehIUp40g.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122895084467425280/vid/avc1/1080x1920/KFmnWUAKfRScusY8.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122895084467425280/pl/xU3G5UZwZYYWwZjk.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122895084467425280/vid/avc1/720x1280/shpfNElY-tqGgxuN.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122895142952804782",
+        "created_at": "2026-11-18T06:47:15.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:47:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122944707718234336"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1739391734491086848",
+              "start": 0,
+              "username": "IXXA00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122944707718234336",
+        "in_reply_to_user_id": "1739391734491086848",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122895142952804782",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@IXXA00 美丽捏🥰"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122895084467425280"
+          ]
+        },
+        "author_id": "1739391734491086848",
+        "conversation_id": "2122895142952804782",
+        "created_at": "2026-11-18T03:30:18.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:30:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122895142952804782"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/CYyFsWEvwV",
+              "end": 33,
+              "expanded_url": "https://x.com/IXXA00/status/2122895142952804782/video/1",
+              "media_key": "13_2122895084467425280",
+              "start": 10,
+              "url": "https://t.co/CYyFsWEvwV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122895142952804782",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2122895084467425280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 466,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "又剪头，不是吧哥。 https://t.co/CYyFsWEvwV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122944707718234336",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10466,
+          "following_count": 1731,
+          "like_count": 41452,
+          "listed_count": 21,
+          "media_count": 5661,
+          "tweet_count": 20323
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-25T21:04:51.000Z",
+        "description": "相望不相即，相思不相见。",
+        "id": "1739391734491086848",
+        "is_identity_verified": false,
+        "location": "0.83 kg",
+        "most_recent_tweet_id": "2122928999026577644",
+        "name": "isla1",
+        "pinned_tweet_id": "2122288420584358270",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1739391734491086848/1793576698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111953674549530624/Ysa4Yys-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8371,
+          "following_count": 4027,
+          "like_count": 50061,
+          "listed_count": 19,
+          "media_count": 3760,
+          "tweet_count": 49396
+        },
+        "url": "",
+        "username": "IXXA00",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

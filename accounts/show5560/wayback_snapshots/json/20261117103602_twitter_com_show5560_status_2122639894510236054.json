@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122479835432026432",
+    "created_at": "2026-11-17T10:36:02.000Z",
+    "display_text_range": [
+      16,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:36:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122639894510236054"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122639894510236054",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122479835432026432",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele 你别的不说，这是真有钱人"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19800,
+        "height": 1050,
+        "media_key": "13_2122249574308044800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122249574308044800/img/sOrFcBcB9aKpOOP-.jpg",
+        "public_metrics": {
+          "view_count": 619376
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122249574308044800/vid/avc1/320x570/f0d_qehfS6T7AlwA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122249574308044800/vid/avc1/480x856/43qWeg7tG1XgShTX.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122249574308044800/vid/avc1/588x1050/HuvImGWICPFEl4bE.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122249574308044800/pl/OMH37TgxqmI9qMww.m3u8?v=ff0"
+          }
+        ],
+        "width": 588
+      },
+      {
+        "height": 1702,
+        "media_key": "3_2122249583069958144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXO-wGubEAAOjSM.jpg",
+        "width": 941
+      },
+      {
+        "height": 983,
+        "media_key": "3_2122249620613136384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXO-ySlagAAm34G.jpg",
+        "width": 591
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122479835432026432",
+        "created_at": "2026-11-17T10:36:02.000Z",
+        "display_text_range": [
+          16,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:36:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122639894510236054"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122639894510236054",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122479835432026432",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele 你别的不说，这是真有钱人"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122249574308044800",
+            "3_2122249583069958144",
+            "3_2122249620613136384"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122479835432026432",
+        "created_at": "2026-11-17T00:00:01.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122479835432026432"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oS0Tt2HMqh",
+              "end": 140,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2122479835432026432/video/1",
+              "media_key": "13_2122249574308044800",
+              "start": 117,
+              "url": "https://t.co/oS0Tt2HMqh"
+            },
+            {
+              "display_url": "pic.x.com/oS0Tt2HMqh",
+              "end": 140,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2122479835432026432/photo/2",
+              "media_key": "3_2122249583069958144",
+              "start": 117,
+              "url": "https://t.co/oS0Tt2HMqh"
+            },
+            {
+              "display_url": "pic.x.com/oS0Tt2HMqh",
+              "end": 140,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2122479835432026432/photo/3",
+              "media_key": "3_2122249620613136384",
+              "start": 117,
+              "url": "https://t.co/oS0Tt2HMqh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122479835432026432",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122249574308044800"
+          },
+          {
+            "media_key": "3_2122249583069958144"
+          },
+          {
+            "media_key": "3_2122249620613136384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "女孩跳舞拍到宫殿般大厅，网友刷“误闯天家”，女孩抖音账号被封禁\n\n近日，抖音上一段女孩跳舞的视频走红。她身后是两层挑高的大厅。弹幕里有人说：“这只是客厅中间一小部分。”\n\n视频涨到1.7万赞，账号主页却显示“该用户被禁止发布作品”。\n\n另一视频大厅画面里，楼梯上方挂着一幅红袍钟馗骑白马的画，构图与故宫刊载的范曾《钟馗策骥图》一致。\n\n网友留言：\n“厕所都比我家客厅大！”\n“好家伙，给格格禁止发视频了”\n“谁看看家里的东西是不是故宫一件我一件”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1466,
+          "impression_count": 1065011,
+          "like_count": 4361,
+          "quote_count": 26,
+          "reply_count": 269,
+          "retweet_count": 324
+        },
+        "reply_settings": "everyone",
+        "text": "女孩跳舞拍到宫殿般大厅，网友刷“误闯天家”，女孩抖音账号被封禁\n\n近日，抖音上一段女孩跳舞的视频走红。她身后是两层挑高的大厅。弹幕里有人说：“这只是客厅中间一小部分。”\n\n视频涨到1.7万赞，账号主页却显示“该用户被禁止发布作品”。 https://t.co/oS0Tt2HMqh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122639894510236054",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10460,
+          "following_count": 1732,
+          "like_count": 41389,
+          "listed_count": 21,
+          "media_count": 5631,
+          "tweet_count": 20260
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2122635859799560343",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2118923070316687423",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2284882,
+          "following_count": 1083,
+          "like_count": 10768,
+          "listed_count": 8973,
+          "media_count": 57068,
+          "tweet_count": 64517
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

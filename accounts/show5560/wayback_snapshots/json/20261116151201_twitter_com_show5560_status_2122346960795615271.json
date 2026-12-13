@@ -1,0 +1,363 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2121779521557049601",
+    "created_at": "2026-11-16T15:12:01.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T16:12:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122346960795615271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1069414274374688771",
+          "start": 0,
+          "username": "ya114514mi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122346960795615271",
+    "in_reply_to_user_id": "1069414274374688771",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121779521557049601",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ya114514mi 对，对吗？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2121775888148938752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIP7bobQAAG7fk.jpg",
+        "width": 810
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2121779327109132288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXITDmwbcAApZ4U.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2121779521557049601",
+        "created_at": "2026-11-16T15:12:01.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T16:12:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122346960795615271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1069414274374688771",
+              "start": 0,
+              "username": "ya114514mi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122346960795615271",
+        "in_reply_to_user_id": "1069414274374688771",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121779521557049601",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ya114514mi 对，对吗？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121775888148938752",
+            "3_2121779327109132288"
+          ]
+        },
+        "author_id": "1069414274374688771",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2121779521557049601",
+        "created_at": "2026-11-15T01:37:13.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T02:37:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121779521557049601"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 19,
+              "tag": "cos"
+            },
+            {
+              "end": 29,
+              "start": 24,
+              "tag": "阿尔图罗"
+            },
+            {
+              "end": 39,
+              "start": 30,
+              "tag": "Virtuosa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/afR6ZZZu8g",
+              "end": 63,
+              "expanded_url": "https://x.com/ya114514mi/status/2121779521557049601/photo/1",
+              "media_key": "3_2121775888148938752",
+              "start": 40,
+              "url": "https://t.co/afR6ZZZu8g"
+            },
+            {
+              "display_url": "pic.x.com/afR6ZZZu8g",
+              "end": 63,
+              "expanded_url": "https://x.com/ya114514mi/status/2121779521557049601/photo/2",
+              "media_key": "3_2121779327109132288",
+              "start": 40,
+              "url": "https://t.co/afR6ZZZu8g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121779521557049601",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121775888148938752"
+          },
+          {
+            "media_key": "3_2121779327109132288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 958,
+          "impression_count": 98029,
+          "like_count": 3663,
+          "quote_count": 4,
+          "reply_count": 66,
+          "retweet_count": 152
+        },
+        "reply_settings": "everyone",
+        "text": "坚持玩明日方舟的话\n会进化成右边那样\n#cos #阿尔图罗 #Virtuosa https://t.co/afR6ZZZu8g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122346960795615271",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10432,
+          "following_count": 1732,
+          "like_count": 41354,
+          "listed_count": 21,
+          "media_count": 5602,
+          "tweet_count": 20211
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-03T02:13:26.000Z",
+        "description": "哦不我的流量!",
+        "id": "1069414274374688771",
+        "is_identity_verified": false,
+        "location": "天!",
+        "most_recent_tweet_id": "2122133022980133180",
+        "name": "壓米",
+        "pinned_tweet_id": "2091548490728133057",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1069414274374688771/1608532282",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101380348248821760/x5M33K3c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3883,
+          "following_count": 518,
+          "like_count": 6320,
+          "listed_count": 25,
+          "media_count": 1571,
+          "tweet_count": 2762
+        },
+        "url": "",
+        "username": "ya114514mi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

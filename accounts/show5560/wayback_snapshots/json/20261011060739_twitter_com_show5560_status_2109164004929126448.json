@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2108860348606632346",
+    "created_at": "2026-10-11T06:07:39.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T07:07:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109164004929126448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1596835451599560706",
+          "start": 0,
+          "username": "Mryan2005_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109164004929126448",
+    "in_reply_to_user_id": "1596835451599560706",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109149942539600307",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mryan2005_1 那很悲伤了）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2108860348606632346",
+        "created_at": "2026-10-11T06:07:39.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:07:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109164004929126448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1596835451599560706",
+              "start": 0,
+              "username": "Mryan2005_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109164004929126448",
+        "in_reply_to_user_id": "1596835451599560706",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109149942539600307",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mryan2005_1 那很悲伤了）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596835451599560706",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "description": "Apple iPad",
+              "id": "972153731067273222",
+              "name": "Apple iPad"
+            }
+          }
+        ],
+        "conversation_id": "2108860348606632346",
+        "created_at": "2026-10-11T05:11:47.000Z",
+        "display_text_range": [
+          10,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:11:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109149942539600307"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109149942539600307",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108860348606632346",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 Yep. This is basically the origin story of how my iPad Air died."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109164004929126448",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8966,
+          "following_count": 1721,
+          "like_count": 39435,
+          "listed_count": 20,
+          "media_count": 4262,
+          "tweet_count": 17956
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-27T11:57:05.000Z",
+        "description": "A programmer who is majoring in deep learning, but now I want to quit the stock market and write a book.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "index.mryan2005.top",
+                "end": 23,
+                "expanded_url": "https://index.mryan2005.top",
+                "start": 0,
+                "url": "https://t.co/qpzMb3Dghf"
+              }
+            ]
+          }
+        },
+        "id": "1596835451599560706",
+        "is_identity_verified": true,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2109160101223526594",
+        "name": "夜桜閑客（人の上に立つための準備をする）",
+        "pinned_tweet_id": "2079594807765401668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596835451599560706/1789611863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105601930148093952/Agw9caM0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 71,
+          "like_count": 3794,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 313
+        },
+        "url": "https://t.co/qpzMb3Dghf",
+        "username": "Mryan2005_1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

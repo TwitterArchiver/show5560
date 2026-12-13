@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121645182051586048",
+        "3_2121645205866840064",
+        "3_2121645226137899008"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "conversation_id": "2121787519541166274",
+    "created_at": "2026-11-15T02:09:00.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T03:09:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121787519541166274"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/kT99DfB32s",
+          "end": 30,
+          "expanded_url": "https://x.com/show5560/status/2121787519541166274/photo/1",
+          "media_key": "3_2121645182051586048",
+          "start": 7,
+          "url": "https://t.co/kT99DfB32s"
+        },
+        {
+          "display_url": "pic.x.com/kT99DfB32s",
+          "end": 30,
+          "expanded_url": "https://x.com/show5560/status/2121787519541166274/photo/2",
+          "media_key": "3_2121645205866840064",
+          "start": 7,
+          "url": "https://t.co/kT99DfB32s"
+        },
+        {
+          "display_url": "pic.x.com/kT99DfB32s",
+          "end": 30,
+          "expanded_url": "https://x.com/show5560/status/2121787519541166274/photo/3",
+          "media_key": "3_2121645226137899008",
+          "start": 7,
+          "url": "https://t.co/kT99DfB32s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121787519541166274",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121645182051586048"
+      },
+      {
+        "media_key": "3_2121645205866840064"
+      },
+      {
+        "media_key": "3_2121645226137899008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "豆包变跳蛋了 https://t.co/kT99DfB32s"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2755,
+        "media_key": "3_2121645182051586048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGZDVeakAAXUgO.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2755,
+        "media_key": "3_2121645205866840064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGZEuMagAA7rcz.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2755,
+        "media_key": "3_2121645226137899008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXGZF5taUAAZhN8.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121645182051586048",
+            "3_2121645205866840064",
+            "3_2121645226137899008"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2121787519541166274",
+        "created_at": "2026-11-15T02:09:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:09:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121787519541166274"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kT99DfB32s",
+              "end": 30,
+              "expanded_url": "https://x.com/show5560/status/2121787519541166274/photo/1",
+              "media_key": "3_2121645182051586048",
+              "start": 7,
+              "url": "https://t.co/kT99DfB32s"
+            },
+            {
+              "display_url": "pic.x.com/kT99DfB32s",
+              "end": 30,
+              "expanded_url": "https://x.com/show5560/status/2121787519541166274/photo/2",
+              "media_key": "3_2121645205866840064",
+              "start": 7,
+              "url": "https://t.co/kT99DfB32s"
+            },
+            {
+              "display_url": "pic.x.com/kT99DfB32s",
+              "end": 30,
+              "expanded_url": "https://x.com/show5560/status/2121787519541166274/photo/3",
+              "media_key": "3_2121645226137899008",
+              "start": 7,
+              "url": "https://t.co/kT99DfB32s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121787519541166274",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121645182051586048"
+          },
+          {
+            "media_key": "3_2121645205866840064"
+          },
+          {
+            "media_key": "3_2121645226137899008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "豆包变跳蛋了 https://t.co/kT99DfB32s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121787519541166274",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10392,
+          "following_count": 1734,
+          "like_count": 41251,
+          "listed_count": 21,
+          "media_count": 5569,
+          "tweet_count": 20150
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122864664522764723",
+    "created_at": "2026-11-18T06:42:52.000Z",
+    "display_text_range": [
+      10,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:42:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122943604218020267"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1363755659477491714",
+          "start": 0,
+          "username": "RxNANOSU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122943604218020267",
+    "in_reply_to_user_id": "1363755659477491714",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122864664522764723",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RxNANOSU 多吃肉肉是对的🥰"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2122863627430756352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXXtOMObgAADuQx.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2122863627413983232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXXtOMKbkAAHSSF.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122863627418120192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXXtOMLasAAXDBw.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2122863627443273729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXXtOMRagAEvpTr.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122863627451736064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXXtOMTboAA8HSg.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122864664522764723",
+        "created_at": "2026-11-18T06:42:52.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:42:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122943604218020267"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1363755659477491714",
+              "start": 0,
+              "username": "RxNANOSU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122943604218020267",
+        "in_reply_to_user_id": "1363755659477491714",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122864664522764723",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RxNANOSU 多吃肉肉是对的🥰"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122863627430756352",
+            "3_2122863627413983232",
+            "3_2122863627418120192",
+            "3_2122863627443273729",
+            "3_2122863627451736064"
+          ]
+        },
+        "author_id": "1363755659477491714",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122864664522764723",
+        "created_at": "2026-11-18T01:29:11.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T02:29:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122864664522764723"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6XIXr8aUE6",
+              "end": 47,
+              "expanded_url": "https://x.com/RxNANOSU/status/2122864664522764723/photo/1",
+              "media_key": "3_2122863627430756352",
+              "start": 24,
+              "url": "https://t.co/6XIXr8aUE6"
+            },
+            {
+              "display_url": "pic.x.com/6XIXr8aUE6",
+              "end": 47,
+              "expanded_url": "https://x.com/RxNANOSU/status/2122864664522764723/photo/2",
+              "media_key": "3_2122863627413983232",
+              "start": 24,
+              "url": "https://t.co/6XIXr8aUE6"
+            },
+            {
+              "display_url": "pic.x.com/6XIXr8aUE6",
+              "end": 47,
+              "expanded_url": "https://x.com/RxNANOSU/status/2122864664522764723/photo/3",
+              "media_key": "3_2122863627418120192",
+              "start": 24,
+              "url": "https://t.co/6XIXr8aUE6"
+            },
+            {
+              "display_url": "pic.x.com/6XIXr8aUE6",
+              "end": 47,
+              "expanded_url": "https://x.com/RxNANOSU/status/2122864664522764723/photo/4",
+              "media_key": "3_2122863627443273729",
+              "start": 24,
+              "url": "https://t.co/6XIXr8aUE6"
+            },
+            {
+              "display_url": "pic.x.com/6XIXr8aUE6",
+              "end": 47,
+              "expanded_url": "https://x.com/RxNANOSU/status/2122864664522764723/photo/5",
+              "media_key": "3_2122863627451736064",
+              "start": 24,
+              "url": "https://t.co/6XIXr8aUE6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122864664522764723",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122863627430756352"
+          },
+          {
+            "media_key": "3_2122863627413983232"
+          },
+          {
+            "media_key": "3_2122863627418120192"
+          },
+          {
+            "media_key": "3_2122863627443273729"
+          },
+          {
+            "media_key": "3_2122863627451736064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 389,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可是，烤肉真的很好吃啊，为什么就不能多吃点肉呢 https://t.co/6XIXr8aUE6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122943604218020267",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10466,
+          "following_count": 1731,
+          "like_count": 41433,
+          "listed_count": 21,
+          "media_count": 5661,
+          "tweet_count": 20312
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-22T07:41:16.000Z",
+        "description": "東紅/NANOSU\n\n爱好:旅游/Kigurumi/音乐/咖啡/🀄️/🎴/🧪速子&☕️茶座(欢喜冤家)/炸猪排\n\n出没:YIC/CAN/CSX/PVG/SZX/HKG/CJU/ICN\n\nDEBUFF:Rx/BZDs(暗面:@RxDongLi)\n\n欢迎扩列唠嗑，我很杂系，成份一堆的（",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "RxDongLi"
+              }
+            ]
+          }
+        },
+        "id": "1363755659477491714",
+        "is_identity_verified": true,
+        "location": "27时世界",
+        "most_recent_tweet_id": "2122902479511957598",
+        "name": "NANOSU",
+        "pinned_tweet_id": "2078058973979345402",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363755659477491714/1768775173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1363756616772845572/wb6SVkG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1396,
+          "following_count": 3091,
+          "like_count": 23845,
+          "listed_count": 8,
+          "media_count": 813,
+          "tweet_count": 5277
+        },
+        "url": "",
+        "username": "RxNANOSU",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

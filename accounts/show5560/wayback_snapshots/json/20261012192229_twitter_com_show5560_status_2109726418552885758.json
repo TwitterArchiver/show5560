@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2109555676016173352",
+    "created_at": "2026-10-12T19:22:29.000Z",
+    "display_text_range": [
+      29,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T20:22:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109726418552885758"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2017099038425042944",
+          "start": 0,
+          "username": "YuanZhi44456"
+        },
+        {
+          "end": 28,
+          "id": "1970336973853507584",
+          "start": 14,
+          "username": "qfngyng120047"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109726418552885758",
+    "in_reply_to_user_id": "2017099038425042944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109702405831143672",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuanZhi44456 @qfngyng120047 确实是\n而且三角洲的技能真的给我玩的恶心坏了😭😭😭\n和朋友双排打机密大坝，有时候能打过，但是大部分正面打都打不过（悲）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2109555676016173352",
+        "created_at": "2026-10-12T19:22:29.000Z",
+        "display_text_range": [
+          29,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:22:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109726418552885758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2017099038425042944",
+              "start": 0,
+              "username": "YuanZhi44456"
+            },
+            {
+              "end": 28,
+              "id": "1970336973853507584",
+              "start": 14,
+              "username": "qfngyng120047"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109726418552885758",
+        "in_reply_to_user_id": "2017099038425042944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109702405831143672",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuanZhi44456 @qfngyng120047 确实是\n而且三角洲的技能真的给我玩的恶心坏了😭😭😭\n和朋友双排打机密大坝，有时候能打过，但是大部分正面打都打不过（悲）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2017099038425042944",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Video Game Hardware",
+              "id": "79",
+              "name": "Video Game Hardware"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Hardware",
+              "id": "1070028376662888448",
+              "name": "Console gaming"
+            }
+          }
+        ],
+        "conversation_id": "2109555676016173352",
+        "created_at": "2026-10-12T17:47:04.000Z",
+        "display_text_range": [
+          25,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T18:47:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109702405831143672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1970336973853507584",
+              "start": 0,
+              "username": "qfngyng120047"
+            },
+            {
+              "end": 24,
+              "id": "1465701247021838341",
+              "start": 15,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109702405831143672",
+        "in_reply_to_user_id": "1970336973853507584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109596859169915123",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qfngyng120047 @show5560 三角洲人是多，但是游戏本身不如暗区突围，无论是手游还是端游，暗区都做的更好，只是三角洲被太多人炒作了，很多人没有接触过暗区。不了解俩游戏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109726418552885758",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8998,
+          "following_count": 1720,
+          "like_count": 39572,
+          "listed_count": 19,
+          "media_count": 4338,
+          "tweet_count": 18094
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-30T04:54:38.000Z",
+        "description": "",
+        "id": "2017099038425042944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109711336301265106",
+        "name": "万致远",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017099213558206468/egPPnj3s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 13,
+          "like_count": 30,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 45
+        },
+        "url": "",
+        "username": "YuanZhi44456",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-23T03:58:53.000Z",
+        "description": "二次元爱好者｜三角洲行动大手子｜音游超级nb\n匿名提问箱：https://t.co/MWlSO4GWig\n欢迎大家互fo喵！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E5%B3%B0%E6%A…",
+                "end": 52,
+                "expanded_url": "https://ngl.link/%E5%B3%B0%E6%A8%B1",
+                "start": 29,
+                "url": "https://t.co/MWlSO4GWig"
+              }
+            ]
+          }
+        },
+        "id": "1970336973853507584",
+        "is_identity_verified": false,
+        "location": "AZ3-仿星研究所",
+        "most_recent_tweet_id": "2109726430229872912",
+        "name": "七峰樱",
+        "pinned_tweet_id": "2109334701014167773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1970336973853507584/1759289179",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104905622840119296/ich7f6Gb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 403,
+          "like_count": 6939,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 1107
+        },
+        "url": "",
+        "username": "qfngyng120047",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

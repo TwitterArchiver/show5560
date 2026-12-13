@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119005551669530624"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "conversation_id": "2119004737848709144",
+    "created_at": "2026-11-07T09:54:29.000Z",
+    "display_text_range": [
+      10,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T10:54:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119005562390319557"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1545277694325116928",
+          "start": 0,
+          "username": "YongQuan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/X1u7Sv59Ik",
+          "end": 52,
+          "expanded_url": "https://x.com/show5560/status/2119005562390319557/photo/1",
+          "media_key": "3_2119005551669530624",
+          "start": 29,
+          "url": "https://t.co/X1u7Sv59Ik"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119005562390319557",
+    "in_reply_to_user_id": "1545277694325116928",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119005551669530624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119004737848709144",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YongQuan 相信奇迹的人，本身就和奇迹一样了不起 https://t.co/X1u7Sv59Ik"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1190,
+        "media_key": "3_2119005551669530624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWg4UoBX0AAEqX3.jpg",
+        "width": 1195
+      },
+      {
+        "height": 738,
+        "media_key": "3_2119004726540849152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWg3kmLXUAACg-m.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119005551669530624"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2119004737848709144",
+        "created_at": "2026-11-07T09:54:29.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:54:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119005562390319557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1545277694325116928",
+              "start": 0,
+              "username": "YongQuan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X1u7Sv59Ik",
+              "end": 52,
+              "expanded_url": "https://x.com/show5560/status/2119005562390319557/photo/1",
+              "media_key": "3_2119005551669530624",
+              "start": 29,
+              "url": "https://t.co/X1u7Sv59Ik"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119005562390319557",
+        "in_reply_to_user_id": "1545277694325116928",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119005551669530624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119004737848709144",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YongQuan 相信奇迹的人，本身就和奇迹一样了不起 https://t.co/X1u7Sv59Ik"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119004726540849152"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2119004737848709144",
+        "created_at": "2026-11-07T09:51:13.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:51:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119004737848709144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QBNlJjV3Vi",
+              "end": 191,
+              "expanded_url": "https://x.com/YongQuan/status/2119004737848709144/photo/1",
+              "media_key": "3_2119004726540849152",
+              "start": 168,
+              "url": "https://t.co/QBNlJjV3Vi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119004737848709144",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119004726540849152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 260,
+                "start": 249,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 189,
+                "id": "1368897611672018953",
+                "start": 179,
+                "username": "XUEQIUxka"
+              }
+            ]
+          },
+          "text": "【互动抽奖】在那天解说完BLG VS DK的比赛后 好久没有这么激动了\n\n我好久没有搞抽奖了 于是我决定\n等到决赛抽一个300元红包和一些其他的3D打印的小东西！\n\n一等奖 45USD（300CNY）\n二等奖 BLG队标模型挂扣（3D打印）*4\n三等奖 英雄联盟桌面标识（3D打印）*5\n四等奖 英雄联盟LOGO钥匙扣（3D打印）*6\n参与奖 一些来自我爱人@XUEQIUxka 的随机小礼物*30\n\n参与条件：赞转评\n开奖条件：达到46次有效参与+11月8日或11月9日有任意一支LPL队伍进入 #Worlds2026 的总决赛\n\n接下来的半决赛和决赛阶段三场比赛\n我会在X进行二路直播\n欢迎大家来玩！\n\n说实话确实有点难打GEN\n肉眼可见今年的GEN比T1强很多很多\n但是IG已经创造这么多奇迹了\n再创造一个和BLG一起打进决赛好吗？相信！！！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "【互动抽奖】在那天解说完BLG VS DK的比赛后 好久没有这么激动了\n\n我好久没有搞抽奖了 于是我决定\n等到决赛抽一个300元红包和一些其他的3D打印的小东西！\n\n一等奖 45USD（300CNY）\n二等奖 BLG队标模型挂扣（3D打印）*4\n三等奖 英雄联盟桌面标识（3D打印）*5\n四等奖 英雄联盟LOGO钥匙扣（3D打印）*6 https://t.co/QBNlJjV3Vi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119005562390319557",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9912,
+          "following_count": 1731,
+          "like_count": 40860,
+          "listed_count": 20,
+          "media_count": 5280,
+          "tweet_count": 19690
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2119004737848709144",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13579,
+          "following_count": 5008,
+          "like_count": 56428,
+          "listed_count": 38,
+          "media_count": 8182,
+          "tweet_count": 20296
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122302079980962195",
+    "created_at": "2026-11-17T10:36:33.000Z",
+    "display_text_range": [
+      8,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:36:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122640027507363937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1832842569849696256",
+          "start": 0,
+          "username": "njdcdf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122640027507363937",
+    "in_reply_to_user_id": "1832842569849696256",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122302079980962195",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@njdcdf 攒豆，爽！！（bushi）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122302079980962195",
+        "created_at": "2026-11-17T10:36:33.000Z",
+        "display_text_range": [
+          8,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:36:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122640027507363937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1832842569849696256",
+              "start": 0,
+              "username": "njdcdf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122640027507363937",
+        "in_reply_to_user_id": "1832842569849696256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122302079980962195",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@njdcdf 攒豆，爽！！（bushi）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1832842569849696256",
+        "conversation_id": "2122302079980962195",
+        "created_at": "2026-11-16T12:13:40.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:13:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122302079980962195"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/xrZqN7HxOr9458…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/xrZqN7HxOr94581/status/2122236147669811544",
+              "start": 9,
+              "url": "https://t.co/cbTLIl8HdI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122302079980962195",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 473,
+          "impression_count": 242488,
+          "like_count": 3643,
+          "quote_count": 75,
+          "reply_count": 400,
+          "retweet_count": 215
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122236147669811544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "评论区纯粹的战斗 https://t.co/cbTLIl8HdI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122640027507363937",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10460,
+          "following_count": 1732,
+          "like_count": 41392,
+          "listed_count": 21,
+          "media_count": 5631,
+          "tweet_count": 20261
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T18:05:12.000Z",
+        "description": "本质色龙",
+        "id": "1832842569849696256",
+        "is_identity_verified": false,
+        "location": "5×10『－5』km",
+        "most_recent_tweet_id": "2122638899466117271",
+        "name": "奶奶的龙",
+        "pinned_tweet_id": "2111886803737473459",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832842569849696256/1792852862",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111194221726339072/EIqBRa34_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 229,
+          "following_count": 247,
+          "like_count": 430,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 669
+        },
+        "url": "",
+        "username": "njdcdf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

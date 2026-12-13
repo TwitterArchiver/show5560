@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117165310726090752"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117098557685555421",
+    "created_at": "2026-11-02T08:02:01.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T09:02:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117165318443556919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1684788633797287936",
+          "start": 0,
+          "username": "Moningmeng"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pwXEC2JAE3",
+          "end": 48,
+          "expanded_url": "https://x.com/show5560/status/2117165318443556919/photo/1",
+          "media_key": "3_2117165310726090752",
+          "start": 25,
+          "url": "https://t.co/pwXEC2JAE3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117165318443556919",
+    "in_reply_to_user_id": "1684788633797287936",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117165310726090752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117098557685555421",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Moningmeng 你们两个是计划好的吗（） https://t.co/pwXEC2JAE3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2400,
+        "media_key": "3_2117165310726090752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGuogSbsAAoW_3.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2117098471060811776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWFx17IaMAAk_EZ.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117165310726090752"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117098557685555421",
+        "created_at": "2026-11-02T08:02:01.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T09:02:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117165318443556919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1684788633797287936",
+              "start": 0,
+              "username": "Moningmeng"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pwXEC2JAE3",
+              "end": 48,
+              "expanded_url": "https://x.com/show5560/status/2117165318443556919/photo/1",
+              "media_key": "3_2117165310726090752",
+              "start": 25,
+              "url": "https://t.co/pwXEC2JAE3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117165318443556919",
+        "in_reply_to_user_id": "1684788633797287936",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117165310726090752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117098557685555421",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Moningmeng 你们两个是计划好的吗（） https://t.co/pwXEC2JAE3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117098471060811776"
+          ]
+        },
+        "author_id": "1684788633797287936",
+        "conversation_id": "2117098557685555421",
+        "created_at": "2026-11-02T03:36:44.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T04:36:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117098557685555421"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TvDL3MQ664",
+              "end": 36,
+              "expanded_url": "https://x.com/Moningmeng/status/2117098557685555421/photo/1",
+              "media_key": "3_2117098471060811776",
+              "start": 13,
+              "url": "https://t.co/TvDL3MQ664"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117098557685555421",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117098471060811776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3239,
+          "like_count": 129,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "睾酮敢靠近一棒子打似喵！ https://t.co/TvDL3MQ664"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117165318443556919",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9747,
+          "following_count": 1731,
+          "like_count": 40691,
+          "listed_count": 20,
+          "media_count": 5089,
+          "tweet_count": 19420
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-28T04:51:35.000Z",
+        "description": "互fo请私信 | 🏳️‍⚧️ 小证含糖 | 谷歌粉丝 | 闺蜜 @maoxianACT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "maoxianACT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/moningmeng",
+                "end": 23,
+                "expanded_url": "https://ngl.link/moningmeng",
+                "start": 0,
+                "url": "https://t.co/tfhHbaQ0gW"
+              }
+            ]
+          }
+        },
+        "id": "1684788633797287936",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2117142870444712239",
+        "name": "沫柠🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684788633797287936/1790576974",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105091640063152128/HPbGtRRg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 30675,
+          "following_count": 12172,
+          "like_count": 101367,
+          "listed_count": 101,
+          "media_count": 6082,
+          "tweet_count": 21812
+        },
+        "url": "https://t.co/tfhHbaQ0gW",
+        "username": "Moningmeng",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2128032617308307688",
+    "created_at": "2026-12-03T14:17:35.000Z",
+    "display_text_range": [
+      11,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T15:17:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128493854785695908"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1000645753767772160",
+          "start": 0,
+          "username": "KirbyDX55"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128493854785695908",
+    "in_reply_to_user_id": "1000645753767772160",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128032617308307688",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KirbyDX55 我不行了，音乐已经在我脑海里自动响起了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 38545,
+        "height": 1726,
+        "media_key": "13_2128031448984846336",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128031448984846336/img/mGAfX68RLfty6Kv7.jpg",
+        "public_metrics": {
+          "view_count": 80627
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128031448984846336/vid/avc1/300x270/hSxzoI4yR_cMFH3W.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128031448984846336/vid/avc1/400x360/JwfSjuwHhuRaoSyz.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128031448984846336/vid/avc1/800x720/vhm6L5n4EZsD27XO.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128031448984846336/pl/shZ3XB5ivh7RwZU3.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 1739,
+        "media_key": "3_2128031467230117888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYhJWDsawAAPggl.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2128032617308307688",
+        "created_at": "2026-12-03T14:17:35.000Z",
+        "display_text_range": [
+          11,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:17:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128493854785695908"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1000645753767772160",
+              "start": 0,
+              "username": "KirbyDX55"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128493854785695908",
+        "in_reply_to_user_id": "1000645753767772160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128032617308307688",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KirbyDX55 我不行了，音乐已经在我脑海里自动响起了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128031448984846336",
+            "3_2128031467230117888"
+          ]
+        },
+        "author_id": "1000645753767772160",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1490376299675721729",
+              "name": "VRChat"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899469046054924",
+              "name": "Virtual reality games"
+            }
+          }
+        ],
+        "conversation_id": "2128032617308307688",
+        "created_at": "2026-12-02T07:44:47.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:44:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128032617308307688"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "Amiya"
+            }
+          ],
+          "urls": [
+            {
+              "description": "KirbyDX's Avatar world",
+              "display_url": "vrchat.com/home/launch?wo…",
+              "end": 141,
+              "expanded_url": "https://vrchat.com/home/launch?worldId=wrld_7c91af5a-e2a7-4aa3-89f2-05e75a9aec6a",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2128032665165312000/9D2PppKa?format=png&name=orig",
+                  "width": 800
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2128032665165312000/9D2PppKa?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 118,
+              "status": 200,
+              "title": "KirbyDX's Avatar world by KirbyDX",
+              "unwound_url": "https://vrchat.com/home/launch?worldId=wrld_7c91af5a-e2a7-4aa3-89f2-05e75a9aec6a",
+              "url": "https://t.co/9WIbuF4SXC"
+            },
+            {
+              "display_url": "pic.x.com/G0js5hbVDQ",
+              "end": 165,
+              "expanded_url": "https://x.com/KirbyDX55/status/2128032617308307688/video/1",
+              "media_key": "13_2128031448984846336",
+              "start": 142,
+              "url": "https://t.co/G0js5hbVDQ"
+            },
+            {
+              "display_url": "pic.x.com/G0js5hbVDQ",
+              "end": 165,
+              "expanded_url": "https://x.com/KirbyDX55/status/2128032617308307688/photo/2",
+              "media_key": "3_2128031467230117888",
+              "start": 142,
+              "url": "https://t.co/G0js5hbVDQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128032617308307688",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2128031448984846336"
+          },
+          {
+            "media_key": "3_2128031467230117888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2750,
+          "impression_count": 258374,
+          "like_count": 9134,
+          "quote_count": 27,
+          "reply_count": 17,
+          "retweet_count": 1187
+        },
+        "reply_settings": "everyone",
+        "text": "#Amiya \nA VRChat avatar based on the 'Amiya dance' meme has been released!\n\nYou can find it in my avatar world(beta)!\nhttps://t.co/9WIbuF4SXC https://t.co/G0js5hbVDQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128493854785695908",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11126,
+          "following_count": 1719,
+          "like_count": 41990,
+          "listed_count": 20,
+          "media_count": 5914,
+          "tweet_count": 20891
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-05-27T07:51:53.000Z",
+        "description": "I love hololiveEN♥\nI am trying to create 3D model related to hololiveEN.\nhttps://t.co/QTmKeGjBXB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sketchfab.com/kirbydx",
+                "end": 96,
+                "expanded_url": "http://sketchfab.com/kirbydx",
+                "start": 73,
+                "url": "https://t.co/QTmKeGjBXB"
+              }
+            ]
+          }
+        },
+        "id": "1000645753767772160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128431464131994101",
+        "name": "KirbyDX_kr",
+        "pinned_tweet_id": "2128032617308307688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1000645753767772160/1646479190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1500068025013137411/uR0cw4pu_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1163,
+          "following_count": 184,
+          "like_count": 5874,
+          "listed_count": 7,
+          "media_count": 135,
+          "tweet_count": 1070
+        },
+        "url": "",
+        "username": "KirbyDX55",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

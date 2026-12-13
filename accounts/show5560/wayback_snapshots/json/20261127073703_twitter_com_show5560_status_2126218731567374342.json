@@ -1,0 +1,627 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2126143486789566909",
+    "created_at": "2026-11-27T07:37:03.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:37:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126218731567374342"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1303335410609790976",
+          "start": 0,
+          "username": "Rococo90933671"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126218731567374342",
+    "in_reply_to_user_id": "1303335410609790976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126143486789566909",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rococo90933671 好可爱！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1254,
+        "media_key": "3_2126143138054176768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGT61VagAA0AYz.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143166453833728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGT8fIa4AAhE9p.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143184422260736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGT9iEbUAAZkTo.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143202004779008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGT-jkbQAAlyPX.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143220971442176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGT_qObkAASpQd.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143240906911744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUA0fasAAymYc.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143256925032448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUBwKb0AAS7D0.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143274851483648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUCy8bwAAIKJx.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143291297271808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUDwNakAAVQnA.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143307902541825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUEuEa4AEYzWx.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143327317929984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUF2ZaMAADnLD.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143341280796672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUGqaaoAAc4Nt.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143355629576192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUHf3boAADbEx.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143371710451712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUIbxaUAAVwwi.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143387913064448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUJYIakAAkQdS.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143403742371840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUKTGaoAAsoTB.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143418523131904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGULKKbIAAfJU2.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143433198989312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUMA1a8AARWN1.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143451309977600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUNETasAAlSCv.jpg",
+        "width": 1254
+      },
+      {
+        "height": 1254,
+        "media_key": "3_2126143468275990528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGUODgbgAAgj2T.jpg",
+        "width": 1254
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2126143486789566909",
+        "created_at": "2026-11-27T07:37:03.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:37:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126218731567374342"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1303335410609790976",
+              "start": 0,
+              "username": "Rococo90933671"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126218731567374342",
+        "in_reply_to_user_id": "1303335410609790976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126143486789566909",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rococo90933671 好可爱！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126143138054176768",
+            "3_2126143166453833728",
+            "3_2126143184422260736",
+            "3_2126143202004779008",
+            "3_2126143220971442176",
+            "3_2126143240906911744",
+            "3_2126143256925032448",
+            "3_2126143274851483648",
+            "3_2126143291297271808",
+            "3_2126143307902541825",
+            "3_2126143327317929984",
+            "3_2126143341280796672",
+            "3_2126143355629576192",
+            "3_2126143371710451712",
+            "3_2126143387913064448",
+            "3_2126143403742371840",
+            "3_2126143418523131904",
+            "3_2126143433198989312",
+            "3_2126143451309977600",
+            "3_2126143468275990528"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "conversation_id": "2126143486789566909",
+        "created_at": "2026-11-27T02:38:03.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:38:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126143486789566909"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/1",
+              "media_key": "3_2126143138054176768",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/2",
+              "media_key": "3_2126143166453833728",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/3",
+              "media_key": "3_2126143184422260736",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/4",
+              "media_key": "3_2126143202004779008",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/5",
+              "media_key": "3_2126143220971442176",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/6",
+              "media_key": "3_2126143240906911744",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/7",
+              "media_key": "3_2126143256925032448",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/8",
+              "media_key": "3_2126143274851483648",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/9",
+              "media_key": "3_2126143291297271808",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/10",
+              "media_key": "3_2126143307902541825",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/11",
+              "media_key": "3_2126143327317929984",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/12",
+              "media_key": "3_2126143341280796672",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/13",
+              "media_key": "3_2126143355629576192",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/14",
+              "media_key": "3_2126143371710451712",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/15",
+              "media_key": "3_2126143387913064448",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/16",
+              "media_key": "3_2126143403742371840",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/17",
+              "media_key": "3_2126143418523131904",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/18",
+              "media_key": "3_2126143433198989312",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/19",
+              "media_key": "3_2126143451309977600",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            },
+            {
+              "display_url": "pic.x.com/bSnpkDjtSc",
+              "end": 35,
+              "expanded_url": "https://x.com/Rococo90933671/status/2126143486789566909/photo/20",
+              "media_key": "3_2126143468275990528",
+              "start": 12,
+              "url": "https://t.co/bSnpkDjtSc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126143486789566909",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126143138054176768"
+          },
+          {
+            "media_key": "3_2126143166453833728"
+          },
+          {
+            "media_key": "3_2126143184422260736"
+          },
+          {
+            "media_key": "3_2126143202004779008"
+          },
+          {
+            "media_key": "3_2126143220971442176"
+          },
+          {
+            "media_key": "3_2126143240906911744"
+          },
+          {
+            "media_key": "3_2126143256925032448"
+          },
+          {
+            "media_key": "3_2126143274851483648"
+          },
+          {
+            "media_key": "3_2126143291297271808"
+          },
+          {
+            "media_key": "3_2126143307902541825"
+          },
+          {
+            "media_key": "3_2126143327317929984"
+          },
+          {
+            "media_key": "3_2126143341280796672"
+          },
+          {
+            "media_key": "3_2126143355629576192"
+          },
+          {
+            "media_key": "3_2126143371710451712"
+          },
+          {
+            "media_key": "3_2126143387913064448"
+          },
+          {
+            "media_key": "3_2126143403742371840"
+          },
+          {
+            "media_key": "3_2126143418523131904"
+          },
+          {
+            "media_key": "3_2126143433198989312"
+          },
+          {
+            "media_key": "3_2126143451309977600"
+          },
+          {
+            "media_key": "3_2126143468275990528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 258,
+          "impression_count": 15790,
+          "like_count": 1133,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 70
+        },
+        "reply_settings": "everyone",
+        "text": "星铁Q版头像(1/2) https://t.co/bSnpkDjtSc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126218731567374342",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10929,
+          "following_count": 1722,
+          "like_count": 41864,
+          "listed_count": 22,
+          "media_count": 5782,
+          "tweet_count": 20640
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，不是学生，本科退学。\n7岁开始玩war3至今的语言爱好者，梦想是成为polyglot。\n椎名林檎を愛する。\n不会屏蔽任何账号。\nLangues: 🇬🇧🇯🇵🇫🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2126201746896875522",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1794837533",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18324,
+          "following_count": 3270,
+          "like_count": 58655,
+          "listed_count": 47,
+          "media_count": 6576,
+          "tweet_count": 30802
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

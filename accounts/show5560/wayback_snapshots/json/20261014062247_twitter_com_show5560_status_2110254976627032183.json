@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2110224931573150073",
+    "created_at": "2026-10-14T06:22:47.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T07:22:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110254976627032183"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2047876720510791680",
+          "start": 0,
+          "username": "DouglasWannb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110254976627032183",
+    "in_reply_to_user_id": "2047876720510791680",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110224931573150073",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DouglasWannb 吓哭了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2110224931573150073",
+        "created_at": "2026-10-14T06:22:47.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:22:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110254976627032183"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2047876720510791680",
+              "start": 0,
+              "username": "DouglasWannb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110254976627032183",
+        "in_reply_to_user_id": "2047876720510791680",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110224931573150073",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DouglasWannb 吓哭了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047876720510791680",
+        "conversation_id": "2110224931573150073",
+        "created_at": "2026-10-14T04:23:24.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:23:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110224931573150073"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/show5560/statu…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/show5560/status/2110184564568027239",
+              "start": 18,
+              "url": "https://t.co/HsASiNJr7u"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110224931573150073",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110184564568027239",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "富婆專用，試試奶狗的棒棒硬不硬 😃 https://t.co/HsASiNJr7u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110254976627032183",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9046,
+          "following_count": 1724,
+          "like_count": 39616,
+          "listed_count": 21,
+          "media_count": 4391,
+          "tweet_count": 18185
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T03:16:57.000Z",
+        "description": "Coder. Product Manager. Fitness veteran. Into music, gaming, and movies.",
+        "id": "2047876720510791680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110254419992625505",
+        "name": "Douglas Wang",
+        "pinned_tweet_id": "2068686476687069286",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047876720510791680/1780410121",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047883879311446016/Vn3UC_8q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 604,
+          "like_count": 13535,
+          "listed_count": 1,
+          "media_count": 311,
+          "tweet_count": 5098
+        },
+        "url": "",
+        "username": "DouglasWannb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

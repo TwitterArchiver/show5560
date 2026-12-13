@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122316108627878035",
+    "created_at": "2026-11-17T10:37:01.000Z",
+    "display_text_range": [
+      15,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:37:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122640142532063559"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1926989278883532800",
+          "start": 0,
+          "username": "karupasu_2059"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122640142532063559",
+    "in_reply_to_user_id": "1926989278883532800",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122316108627878035",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@karupasu_2059 我去？！\n霹雳爆炸？！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2133,
+        "height": 720,
+        "media_key": "13_2122316090592378881",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122316090592378881/img/JDOYBOZTWS-0lW0Q.jpg",
+        "public_metrics": {
+          "view_count": 440318
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122316090592378881/vid/avc1/480x270/rmBHEJThVKz1m3gN.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122316090592378881/vid/avc1/640x360/Oh28Ia5tQ2GGWgXF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122316090592378881/vid/avc1/1280x720/7tKPRVcYzvppIzMa.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122316090592378881/pl/AizYplli1GNnmuj6.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122316108627878035",
+        "created_at": "2026-11-17T10:37:01.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:37:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122640142532063559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1926989278883532800",
+              "start": 0,
+              "username": "karupasu_2059"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122640142532063559",
+        "in_reply_to_user_id": "1926989278883532800",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122316108627878035",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@karupasu_2059 我去？！\n霹雳爆炸？！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122316090592378881"
+          ]
+        },
+        "author_id": "1926989278883532800",
+        "conversation_id": "2122316108627878035",
+        "created_at": "2026-11-16T13:09:25.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:09:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122316108627878035"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0pf8sIHsaa",
+              "end": 31,
+              "expanded_url": "https://x.com/karupasu_2059/status/2122316108627878035/video/1",
+              "media_key": "13_2122316090592378881",
+              "start": 8,
+              "url": "https://t.co/0pf8sIHsaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122316108627878035",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2122316090592378881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7636,
+          "impression_count": 1174730,
+          "like_count": 51964,
+          "quote_count": 125,
+          "reply_count": 45,
+          "retweet_count": 4731
+        },
+        "reply_settings": "everyone",
+        "text": "これほんとすき https://t.co/0pf8sIHsaa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122640142532063559",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10460,
+          "following_count": 1732,
+          "like_count": 41392,
+          "listed_count": 21,
+          "media_count": 5631,
+          "tweet_count": 20262
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-26T13:11:17.000Z",
+        "description": "ネタツイ用に垢作りました！いつの日か100バズか1000バズしてみたい！ピンク髪のアイコンのキャラはかおす先生！→ @zine_chandayo 相方 は→ @Fulaydu 251は→@grw_08 @kurumiwariina",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 58,
+                "username": "zine_chandayo"
+              },
+              {
+                "end": 87,
+                "start": 79,
+                "username": "Fulaydu"
+              },
+              {
+                "end": 100,
+                "start": 93,
+                "username": "grw_08"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "kurumiwariina"
+              }
+            ]
+          }
+        },
+        "id": "1926989278883532800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122528423025443239",
+        "name": "かるぱす",
+        "pinned_tweet_id": "1979925779376148883",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1926989278883532800/1758247688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110005079030030336/AqO8_Eyl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1988,
+          "following_count": 482,
+          "like_count": 5487,
+          "listed_count": 5,
+          "media_count": 1683,
+          "tweet_count": 7380
+        },
+        "url": "",
+        "username": "karupasu_2059",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

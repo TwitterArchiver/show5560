@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2109082301527408666",
+    "created_at": "2026-10-12T06:24:23.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T07:24:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109530600801788282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2101475943852253184",
+          "start": 0,
+          "username": "yigezhidian"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109530600801788282",
+    "in_reply_to_user_id": "2101475943852253184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109519079786570175",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yigezhidian 但是这课上的顺畅呀😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2109082301527408666",
+        "created_at": "2026-10-12T06:24:23.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:24:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109530600801788282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2101475943852253184",
+              "start": 0,
+              "username": "yigezhidian"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109530600801788282",
+        "in_reply_to_user_id": "2101475943852253184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109519079786570175",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yigezhidian 但是这课上的顺畅呀😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101475943852253184",
+        "conversation_id": "2109082301527408666",
+        "created_at": "2026-10-12T05:38:36.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T06:38:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109519079786570175"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109519079786570175",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109082301527408666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 这课上得真憋屈喵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109530600801788282",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8989,
+          "following_count": 1720,
+          "like_count": 39522,
+          "listed_count": 20,
+          "media_count": 4308,
+          "tweet_count": 18039
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T00:59:16.000Z",
+        "description": "给我一个支点 我可以撬起整个地球喵\n纯良走资派 支持自由民主公正法执喵\n鉴证号 欢迎互fo互B喵",
+        "id": "2101475943852253184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109524860636446879",
+        "name": "支点🍥🇺🇸🇯🇵🇹🇼🐍🚁",
+        "pinned_tweet_id": "2105469112394854879",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101475943852253184/1789867899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101479022966214656/jY26xfXj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 84,
+          "following_count": 436,
+          "like_count": 513,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 196
+        },
+        "url": "",
+        "username": "yigezhidian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

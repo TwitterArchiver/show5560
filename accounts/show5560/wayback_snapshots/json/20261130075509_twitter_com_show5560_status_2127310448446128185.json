@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2127107826946355610",
+    "created_at": "2026-11-30T07:55:09.000Z",
+    "display_text_range": [
+      12,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T08:55:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127310448446128185"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1468848378544984066",
+          "start": 0,
+          "username": "t_l_office"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127310448446128185",
+    "in_reply_to_user_id": "1468848378544984066",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127107826946355610",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@t_l_office 对对吗？这不对吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "16_2127087368675221504",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYTusSgbYAAUeom.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYTusSgbYAAUeom.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2127107826946355610",
+        "created_at": "2026-11-30T07:55:09.000Z",
+        "display_text_range": [
+          12,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:55:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127310448446128185"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1468848378544984066",
+              "start": 0,
+              "username": "t_l_office"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127310448446128185",
+        "in_reply_to_user_id": "1468848378544984066",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127107826946355610",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@t_l_office 对对吗？这不对吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2127087368675221504"
+          ]
+        },
+        "author_id": "1468848378544984066",
+        "conversation_id": "2127107826946355610",
+        "created_at": "2026-11-29T18:30:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T19:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127107826946355610"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pKecxn48sN",
+              "end": 34,
+              "expanded_url": "https://x.com/t_l_office/status/2127107826946355610/photo/1",
+              "media_key": "16_2127087368675221504",
+              "start": 11,
+              "url": "https://t.co/pKecxn48sN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127107826946355610",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2127087368675221504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 408,
+          "impression_count": 35470,
+          "like_count": 1272,
+          "quote_count": 2,
+          "reply_count": 23,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "请好好休息吧.jpg https://t.co/pKecxn48sN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127310448446128185",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11059,
+          "following_count": 1720,
+          "like_count": 41915,
+          "listed_count": 20,
+          "media_count": 5862,
+          "tweet_count": 20776
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-09T07:42:12.000Z",
+        "description": "分享生活\n大肥鱼、AI绘画、四格\n尊重所有的声音，骂我的不行\n\n串不串，一直烦",
+        "id": "1468848378544984066",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127308299511206178",
+        "name": "TL-office",
+        "pinned_tweet_id": "2126290639981867505",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468848378544984066/1650382494",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1468849609199939587/Pb9DPfsU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3372,
+          "following_count": 3183,
+          "like_count": 16087,
+          "listed_count": 5,
+          "media_count": 523,
+          "tweet_count": 11098
+        },
+        "url": "",
+        "username": "t_l_office",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

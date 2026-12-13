@@ -1,0 +1,378 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2130457395684085787",
+    "created_at": "2026-12-09T15:54:48.000Z",
+    "display_text_range": [
+      8,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T16:54:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130692650101854372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1211266438020751360",
+          "start": 0,
+          "username": "FD_jin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130692650101854372",
+    "in_reply_to_user_id": "1211266438020751360",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130457395684085787",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FD_jin 到处炸炸炸（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2130457384074305536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDntALbYAASfeE.jpg",
+        "width": 2891
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2130457395684085787",
+        "created_at": "2026-12-09T15:54:48.000Z",
+        "display_text_range": [
+          8,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T16:54:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130692650101854372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1211266438020751360",
+              "start": 0,
+              "username": "FD_jin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130692650101854372",
+        "in_reply_to_user_id": "1211266438020751360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130457395684085787",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FD_jin 到处炸炸炸（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130457384074305536"
+          ]
+        },
+        "author_id": "1211266438020751360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Pie",
+              "id": "825066065726099456",
+              "name": "Pie"
+            }
+          }
+        ],
+        "conversation_id": "2130457395684085787",
+        "created_at": "2026-12-09T00:19:59.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T01:19:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130457395684085787"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 0,
+              "tag": "アークナイツ"
+            },
+            {
+              "end": 18,
+              "start": 8,
+              "tag": "arknights"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VfRvPqaqNJ",
+              "end": 60,
+              "expanded_url": "https://x.com/FD_jin/status/2130457395684085787/photo/1",
+              "media_key": "3_2130457384074305536",
+              "start": 37,
+              "url": "https://t.co/VfRvPqaqNJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130457395684085787",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130457384074305536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 410,
+          "impression_count": 35848,
+          "like_count": 5268,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 696
+        },
+        "reply_settings": "everyone",
+        "text": "#アークナイツ #arknights\nラテラーノとアップルパイ急便の日常 https://t.co/VfRvPqaqNJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130692650101854372",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2129782318026141748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11477,
+          "following_count": 1719,
+          "like_count": 42119,
+          "listed_count": 21,
+          "media_count": 6011,
+          "tweet_count": 21105
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-29T12:43:31.000Z",
+        "description": "趣味で絵を描いてます。\n■Commission:https://t.co/y7yv1vVT13\n■作ったグッズhttps://t.co/4VMpHI8ihG\n■過去絵とか https://t.co/ZqZWGD74k0\n■絵のお誘い・依頼はDM/skeb",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@FD_jin00",
+                "end": 47,
+                "expanded_url": "https://skeb.jp/@FD_jin00",
+                "start": 24,
+                "url": "https://t.co/y7yv1vVT13"
+              },
+              {
+                "display_url": "himatubu-tei.booth.pm",
+                "end": 78,
+                "expanded_url": "https://himatubu-tei.booth.pm/",
+                "start": 55,
+                "url": "https://t.co/4VMpHI8ihG"
+              },
+              {
+                "display_url": "pixiv.net/users/49279982",
+                "end": 109,
+                "expanded_url": "https://www.pixiv.net/users/49279982",
+                "start": 86,
+                "url": "https://t.co/ZqZWGD74k0"
+              }
+            ]
+          }
+        },
+        "id": "1211266438020751360",
+        "is_identity_verified": false,
+        "location": "●絵のAI学習、無断転載・加工・使用禁止",
+        "most_recent_tweet_id": "2130659141089919463",
+        "name": "火魔じん",
+        "pinned_tweet_id": "2128042688033538508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1211266438020751360/1793779882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1965238137510395908/0rgdB_1C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6062,
+          "following_count": 337,
+          "like_count": 13686,
+          "listed_count": 43,
+          "media_count": 1289,
+          "tweet_count": 9976
+        },
+        "url": "",
+        "username": "FD_jin",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

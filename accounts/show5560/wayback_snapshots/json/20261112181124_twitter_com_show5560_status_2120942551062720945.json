@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2120791178300015095",
+    "created_at": "2026-11-12T18:11:24.000Z",
+    "display_text_range": [
+      14,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T19:11:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120942551062720945"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2031616425891377152",
+          "start": 0,
+          "username": "Gal_ni_honki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120942551062720945",
+    "in_reply_to_user_id": "2031616425891377152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120791178300015095",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gal_ni_honki 怎么这个视频还在追我"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20387,
+        "height": 902,
+        "media_key": "13_2120791145932525568",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120791145932525568/img/wUK9W-Ex6IQj1KCm.jpg",
+        "public_metrics": {
+          "view_count": 190475
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120791145932525568/vid/avc1/320x500/tXJaunQ2XmQzklr5.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120791145932525568/vid/avc1/480x750/2LQPA3WUwHKpZo3N.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120791145932525568/vid/avc1/576x902/xo9m7V08m_vEmLIC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120791145932525568/pl/PXnpl15P25GQ6J1k.m3u8?v=2bb"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2120791178300015095",
+        "created_at": "2026-11-12T18:11:24.000Z",
+        "display_text_range": [
+          14,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T19:11:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120942551062720945"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2031616425891377152",
+              "start": 0,
+              "username": "Gal_ni_honki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120942551062720945",
+        "in_reply_to_user_id": "2031616425891377152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120791178300015095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gal_ni_honki 怎么这个视频还在追我"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120791145932525568"
+          ]
+        },
+        "author_id": "2031616425891377152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732125993910272",
+              "name": "test (us,ja)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089733029857988608",
+              "name": "test (other,ja)"
+            }
+          }
+        ],
+        "conversation_id": "2120791178300015095",
+        "created_at": "2026-11-12T08:09:53.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T09:09:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120791178300015095"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iR17P18tn8",
+              "end": 47,
+              "expanded_url": "https://x.com/Gal_ni_honki/status/2120791178300015095/video/1",
+              "media_key": "13_2120791145932525568",
+              "start": 24,
+              "url": "https://t.co/iR17P18tn8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120791178300015095",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2120791145932525568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1775,
+          "impression_count": 376204,
+          "like_count": 15873,
+          "quote_count": 202,
+          "reply_count": 69,
+          "retweet_count": 2655
+        },
+        "reply_settings": "everyone",
+        "text": "ノー勉でテスト挑んだら半分もわからなくて今これ https://t.co/iR17P18tn8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120942551062720945",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10373,
+          "following_count": 1731,
+          "like_count": 41113,
+          "listed_count": 21,
+          "media_count": 5480,
+          "tweet_count": 20033
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-11T06:22:53.000Z",
+        "description": "#新参ツイ廃￤サブ@q0qam￤🗝@brilliant_nobu\n相棒@rimchano",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 6,
+                "start": 0,
+                "tag": "新参ツイ廃"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 15,
+                "start": 9,
+                "username": "q0qam"
+              },
+              {
+                "end": 32,
+                "start": 17,
+                "username": "brilliant_nobu"
+              },
+              {
+                "end": 44,
+                "start": 35,
+                "username": "rimchano"
+              }
+            ]
+          }
+        },
+        "id": "2031616425891377152",
+        "is_identity_verified": false,
+        "location": "イキスギ県立ホモガキ中学校3年 ",
+        "most_recent_tweet_id": "2120933437846720720",
+        "name": "うんぴすブリリアント",
+        "pinned_tweet_id": "2115282325366050942",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031616425891377152/1780638588",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062880750077419520/LnUd7yCO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 690,
+          "like_count": 7302,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 968
+        },
+        "url": "",
+        "username": "Gal_ni_honki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

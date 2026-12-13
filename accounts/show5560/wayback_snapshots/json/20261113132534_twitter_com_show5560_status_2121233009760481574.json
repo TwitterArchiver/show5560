@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2121093771865792674",
+    "created_at": "2026-11-13T13:25:34.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:25:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121233009760481574"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1240908410851168257",
+          "start": 0,
+          "username": "togame_momo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121233009760481574",
+    "in_reply_to_user_id": "1240908410851168257",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121093771865792674",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@togame_momo 感觉好棒w"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9085,
+        "height": 1280,
+        "media_key": "13_2121093739590672384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121093739590672384/img/RA--0OxTqghHG2G-.jpg",
+        "public_metrics": {
+          "view_count": 2129
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121093739590672384/vid/avc1/320x568/2upG6RsVdbBP8J7Y.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121093739590672384/vid/avc1/480x852/j3pBsDWQVMaUv_rU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121093739590672384/vid/avc1/720x1280/jNxByh6f-Tk0DRc-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121093739590672384/pl/H7O85RDaxh3VSI4B.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2121093771865792674",
+        "created_at": "2026-11-13T13:25:34.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:25:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121233009760481574"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1240908410851168257",
+              "start": 0,
+              "username": "togame_momo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121233009760481574",
+        "in_reply_to_user_id": "1240908410851168257",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121093771865792674",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@togame_momo 感觉好棒w"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121093739590672384"
+          ]
+        },
+        "author_id": "1240908410851168257",
+        "conversation_id": "2121093771865792674",
+        "created_at": "2026-11-13T04:12:17.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:12:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121093771865792674"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "超かぐや姫"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yHcoYFHYGx",
+              "end": 30,
+              "expanded_url": "https://x.com/togame_momo/status/2121093771865792674/video/1",
+              "media_key": "13_2121093739590672384",
+              "start": 7,
+              "url": "https://t.co/yHcoYFHYGx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121093771865792674",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2121093739590672384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 106,
+          "impression_count": 6276,
+          "like_count": 567,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "#超かぐや姫 https://t.co/yHcoYFHYGx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121233009760481574",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10395,
+          "following_count": 1733,
+          "like_count": 41200,
+          "listed_count": 21,
+          "media_count": 5509,
+          "tweet_count": 20066
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-20T07:50:03.000Z",
+        "description": "🔰眠い🔰 / @Sena_Kig / 裏：@Niwasaka_Rira\n\nチルノ / 弦巻こころ / 庭坂りら / 聖園ミカ / あめちゃん / 筒隠月子 / グレイス / かぐや / ソラ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 7,
+                "username": "Sena_Kig"
+              },
+              {
+                "end": 35,
+                "start": 21,
+                "username": "Niwasaka_Rira"
+              }
+            ]
+          }
+        },
+        "id": "1240908410851168257",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121099605731692959",
+        "name": "十咎もも🍑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1240908410851168257/1759890461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975749867697029120/65ba9Ol7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4496,
+          "following_count": 1426,
+          "like_count": 24221,
+          "listed_count": 21,
+          "media_count": 162,
+          "tweet_count": 2273
+        },
+        "url": "",
+        "username": "togame_momo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

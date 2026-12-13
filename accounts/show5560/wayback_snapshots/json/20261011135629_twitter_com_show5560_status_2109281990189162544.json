@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2109272719019987063",
+    "created_at": "2026-10-11T13:56:29.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T14:56:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109281990189162544"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1666329123223121922",
+          "start": 0,
+          "username": "chuanxiduo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109281990189162544",
+    "in_reply_to_user_id": "1666329123223121922",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109272719019987063",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chuanxiduo 哇，小猫好可爱"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11466,
+        "height": 1920,
+        "media_key": "13_2109272162351927296",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109272162351927296/img/tZf9rIVL7toVB24Z.jpg",
+        "public_metrics": {
+          "view_count": 232
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109272162351927296/vid/avc1/320x568/c8m9Z3zFNptU-DYC.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109272162351927296/vid/avc1/480x852/rZ56n0scy2oF64Io.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109272162351927296/vid/avc1/1080x1920/PZxTfN00XOnqpyJr.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109272162351927296/vid/avc1/720x1280/YjaTp-Tgx2vaagBV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109272162351927296/pl/4-AHScXUoYdXTChT.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2109272719019987063",
+        "created_at": "2026-10-11T13:56:29.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T14:56:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109281990189162544"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1666329123223121922",
+              "start": 0,
+              "username": "chuanxiduo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109281990189162544",
+        "in_reply_to_user_id": "1666329123223121922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109272719019987063",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chuanxiduo 哇，小猫好可爱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109272162351927296"
+          ]
+        },
+        "author_id": "1666329123223121922",
+        "conversation_id": "2109272719019987063",
+        "created_at": "2026-10-11T13:19:39.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T14:19:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109272719019987063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZDihM3LBH8",
+              "end": 41,
+              "expanded_url": "https://x.com/chuanxiduo/status/2109272719019987063/video/1",
+              "media_key": "13_2109272162351927296",
+              "start": 18,
+              "url": "https://t.co/ZDihM3LBH8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109272719019987063",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109272162351927296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 877,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "两只小猫你追我赶\n\n然后乌鸦坐飞机 https://t.co/ZDihM3LBH8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109281990189162544",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8971,
+          "following_count": 1720,
+          "like_count": 39484,
+          "listed_count": 20,
+          "media_count": 4280,
+          "tweet_count": 17997
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-07T06:20:03.000Z",
+        "description": "日常清水推，偶尔抽象，碎碎念～喜欢收藏各种好看的衣服和鞋子，不定期po汉服/cos自拍\n谢谢关注我的小世界！祝您天天开心~~\n我的粉丝群: https://t.co/R9vvVf6IsL",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/xiduochuanss",
+                "end": 93,
+                "expanded_url": "https://t.me/xiduochuanss",
+                "start": 70,
+                "url": "https://t.co/R9vvVf6IsL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "jmycos.com",
+                "end": 23,
+                "expanded_url": "http://jmycos.com",
+                "start": 0,
+                "url": "https://t.co/VuJIi70jSf"
+              }
+            ]
+          }
+        },
+        "id": "1666329123223121922",
+        "is_identity_verified": false,
+        "location": "自用vpn推荐",
+        "most_recent_tweet_id": "2109275208486174872",
+        "name": "喜多川💕",
+        "pinned_tweet_id": "2075166125927858458",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1666329123223121922/1699974514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1763576092928192512/M8JQsMgP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 115978,
+          "following_count": 1726,
+          "like_count": 9592,
+          "listed_count": 351,
+          "media_count": 739,
+          "tweet_count": 2850
+        },
+        "url": "https://t.co/VuJIi70jSf",
+        "username": "chuanxiduo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

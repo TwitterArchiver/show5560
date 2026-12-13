@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2129663314988830753",
+    "created_at": "2026-12-07T10:40:07.000Z",
+    "display_text_range": [
+      13,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T11:40:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129888680848605590"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1591395021877542912",
+          "start": 0,
+          "username": "frierenmaga"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129888680848605590",
+    "in_reply_to_user_id": "1591395021877542912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129663314988830753",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@frierenmaga 这首歌一直在我的歌单里\n感觉好好听！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 88166,
+        "height": 398,
+        "media_key": "13_2129663208512204800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129663208512204800/img/tR_Dp2nL_SvQTXbE.jpg",
+        "public_metrics": {
+          "view_count": 281588
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129663208512204800/vid/avc1/488x270/z7-G6uHK_z3n8feC.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129663208512204800/vid/avc1/720x398/iLmiET_ORKdHehXf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129663208512204800/pl/323_CsopI0kliOQr.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2129663314988830753",
+        "created_at": "2026-12-07T10:40:07.000Z",
+        "display_text_range": [
+          13,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:40:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129888680848605590"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1591395021877542912",
+              "start": 0,
+              "username": "frierenmaga"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129888680848605590",
+        "in_reply_to_user_id": "1591395021877542912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129663314988830753",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@frierenmaga 这首歌一直在我的歌单里\n感觉好好听！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129663208512204800"
+          ]
+        },
+        "author_id": "1591395021877542912",
+        "conversation_id": "2129663314988830753",
+        "created_at": "2026-12-06T19:44:36.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T20:44:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129663314988830753"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1RQ6VuFFLW",
+              "end": 97,
+              "expanded_url": "https://x.com/frierenmaga/status/2129663314988830753/video/1",
+              "media_key": "13_2129663208512204800",
+              "start": 74,
+              "url": "https://t.co/1RQ6VuFFLW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129663314988830753",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2129663208512204800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1835,
+          "impression_count": 648650,
+          "like_count": 15009,
+          "quote_count": 202,
+          "reply_count": 308,
+          "retweet_count": 1688
+        },
+        "reply_settings": "everyone",
+        "text": "isso aqui foi uma febre quando lançou e foi pro esquecimento muito rápido https://t.co/1RQ6VuFFLW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129888680848605590",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2129782318026141748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11345,
+          "following_count": 1720,
+          "like_count": 42062,
+          "listed_count": 20,
+          "media_count": 5981,
+          "tweet_count": 21037
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-12T11:38:46.000Z",
+        "description": "procurando grimórios",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/frierenmaga",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/frierenmaga",
+                "start": 0,
+                "url": "https://t.co/RbLYDUz1Rc"
+              }
+            ]
+          }
+        },
+        "id": "1591395021877542912",
+        "is_identity_verified": false,
+        "location": "hatsune miku",
+        "most_recent_tweet_id": "2129861392266051604",
+        "name": "frieren a grande maga",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1591395021877542912/1793550243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1790701437913047040/Zwp1wQMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29082,
+          "following_count": 2057,
+          "like_count": 58742,
+          "listed_count": 20,
+          "media_count": 8686,
+          "tweet_count": 39660
+        },
+        "url": "https://t.co/RbLYDUz1Rc",
+        "username": "frierenmaga",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

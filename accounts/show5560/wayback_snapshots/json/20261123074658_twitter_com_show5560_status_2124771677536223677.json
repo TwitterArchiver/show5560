@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2124507291248685449",
+    "created_at": "2026-11-23T07:46:58.000Z",
+    "display_text_range": [
+      7,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T08:46:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124771677536223677"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2095044312044027905",
+          "start": 0,
+          "username": "jzewn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124771677536223677",
+    "in_reply_to_user_id": "2095044312044027905",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124507291248685449",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jzewn 这三个都很可爱，我都喜欢😋"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 202,
+        "media_key": "16_2124507222239797248",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXvEEABa4AA5hzr.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXvEEABa4AA5hzr.mp4"
+          }
+        ],
+        "width": 200
+      },
+      {
+        "height": 378,
+        "media_key": "16_2124507244251447296",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXvEFSBaAAAF9rX.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXvEFSBaAAAF9rX.mp4"
+          }
+        ],
+        "width": 328
+      },
+      {
+        "height": 500,
+        "media_key": "16_2124507265084649473",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXvEGfobcAE1q_A.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXvEGfobcAE1q_A.mp4"
+          }
+        ],
+        "width": 500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2124507291248685449",
+        "created_at": "2026-11-23T07:46:58.000Z",
+        "display_text_range": [
+          7,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:46:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124771677536223677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2095044312044027905",
+              "start": 0,
+              "username": "jzewn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124771677536223677",
+        "in_reply_to_user_id": "2095044312044027905",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124507291248685449",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jzewn 这三个都很可爱，我都喜欢😋"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2124507222239797248",
+            "16_2124507244251447296",
+            "16_2124507265084649473"
+          ]
+        },
+        "author_id": "2095044312044027905",
+        "conversation_id": "2124507291248685449",
+        "created_at": "2026-11-22T14:16:24.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:16:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124507291248685449"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jkXfHpMKTj",
+              "end": 43,
+              "expanded_url": "https://x.com/jzewn/status/2124507291248685449/photo/1",
+              "media_key": "16_2124507222239797248",
+              "start": 20,
+              "url": "https://t.co/jkXfHpMKTj"
+            },
+            {
+              "display_url": "pic.x.com/jkXfHpMKTj",
+              "end": 43,
+              "expanded_url": "https://x.com/jzewn/status/2124507291248685449/photo/2",
+              "media_key": "16_2124507244251447296",
+              "start": 20,
+              "url": "https://t.co/jkXfHpMKTj"
+            },
+            {
+              "display_url": "pic.x.com/jkXfHpMKTj",
+              "end": 43,
+              "expanded_url": "https://x.com/jzewn/status/2124507291248685449/photo/3",
+              "media_key": "16_2124507265084649473",
+              "start": 20,
+              "url": "https://t.co/jkXfHpMKTj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124507291248685449",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2124507222239797248"
+          },
+          {
+            "media_key": "16_2124507244251447296"
+          },
+          {
+            "media_key": "16_2124507265084649473"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 123,
+          "impression_count": 28669,
+          "like_count": 708,
+          "quote_count": 3,
+          "reply_count": 46,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "这三个画风的大肥鱼，你们更喜欢哪一个？ https://t.co/jkXfHpMKTj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124771683001098449",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10713,
+          "following_count": 1725,
+          "like_count": 41813,
+          "listed_count": 21,
+          "media_count": 5825,
+          "tweet_count": 20620
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-02T07:08:41.000Z",
+        "description": "一只白猫\n第一次翻墙，正在摸索中，感谢大家的指点！",
+        "id": "2095044312044027905",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124750931757879603",
+        "name": "一只白猫",
+        "pinned_tweet_id": "2115985322593100095",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095044312044027905/1791599599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108747675868749824/lMxv45LJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6836,
+          "following_count": 7161,
+          "like_count": 9065,
+          "listed_count": 3,
+          "media_count": 1061,
+          "tweet_count": 10156
+        },
+        "url": "",
+        "username": "jzewn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

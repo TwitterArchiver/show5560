@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111775849586495488"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "conversation_id": "2111807760694141075",
+    "created_at": "2026-10-18T13:13:00.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T14:13:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111807760694141075"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/C11uYzRgyd",
+          "end": 47,
+          "expanded_url": "https://x.com/show5560/status/2111807760694141075/photo/1",
+          "media_key": "3_2111775849586495488",
+          "start": 24,
+          "url": "https://t.co/C11uYzRgyd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111807760694141075",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111775849586495488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这是生怕我赶上打扰你们的二人世界嘛(°ー°〃) https://t.co/C11uYzRgyd"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1340,
+        "media_key": "3_2111775849586495488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6I8k_aEAArp3W.jpg",
+        "width": 924
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111775849586495488"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2111807760694141075",
+        "created_at": "2026-10-18T13:13:00.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T14:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111807760694141075"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C11uYzRgyd",
+              "end": 47,
+              "expanded_url": "https://x.com/show5560/status/2111807760694141075/photo/1",
+              "media_key": "3_2111775849586495488",
+              "start": 24,
+              "url": "https://t.co/C11uYzRgyd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111807760694141075",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111775849586495488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这是生怕我赶上打扰你们的二人世界嘛(°ー°〃) https://t.co/C11uYzRgyd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111807760694141075",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9175,
+          "following_count": 1724,
+          "like_count": 39881,
+          "listed_count": 21,
+          "media_count": 4547,
+          "tweet_count": 18493
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

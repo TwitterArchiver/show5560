@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2127400535284498897",
+    "created_at": "2026-12-01T10:15:17.000Z",
+    "display_text_range": [
+      20,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T11:15:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127708102871199766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2104894357350580224",
+          "start": 0,
+          "username": "killyaxz"
+        },
+        {
+          "end": 19,
+          "id": "1653923110108688384",
+          "start": 10,
+          "username": "gnukeith"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127708102871199766",
+    "in_reply_to_user_id": "2104894357350580224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127576354300297533",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@killyaxz @gnukeith 豆包显得格格不入，为了照顾她，放了个奥特曼进去🤣"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127576343210586113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYaraWmXcAEESd3.jpg",
+        "width": 938
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2127400535284498897",
+        "created_at": "2026-12-01T10:15:17.000Z",
+        "display_text_range": [
+          20,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:15:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127708102871199766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2104894357350580224",
+              "start": 0,
+              "username": "killyaxz"
+            },
+            {
+              "end": 19,
+              "id": "1653923110108688384",
+              "start": 10,
+              "username": "gnukeith"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127708102871199766",
+        "in_reply_to_user_id": "2104894357350580224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127576354300297533",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@killyaxz @gnukeith 豆包显得格格不入，为了照顾她，放了个奥特曼进去🤣"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127576343210586113"
+          ]
+        },
+        "author_id": "2104894357350580224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127400535284498897",
+        "created_at": "2026-12-01T01:31:45.000Z",
+        "display_text_range": [
+          10,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T02:31:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127576354300297533"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1653923110108688384",
+              "start": 0,
+              "username": "gnukeith"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/31UTvfnKcf",
+              "end": 57,
+              "expanded_url": "https://x.com/killyaxz/status/2127576354300297533/photo/1",
+              "media_key": "3_2127576343210586113",
+              "start": 34,
+              "url": "https://t.co/31UTvfnKcf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127576354300297533",
+        "in_reply_to_user_id": "1653923110108688384",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127576343210586113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 18189,
+          "like_count": 168,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127400535284498897",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gnukeith 不止有Deepseek ，其他模型也有拟人化哦 https://t.co/31UTvfnKcf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127708102871199766",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11047,
+          "following_count": 1719,
+          "like_count": 41954,
+          "listed_count": 20,
+          "media_count": 5889,
+          "tweet_count": 20835
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T11:22:14.000Z",
+        "description": "我就像一面镜子，如果你温和的对我，我也会温和对你，如果你很没有素质的对我，那么抱歉，我并不会包容你",
+        "id": "2104894357350580224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127702295756575123",
+        "name": "墨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104894357350580224/1791310423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123232043589095424/S4d3-Ii0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 15,
+          "like_count": 672,
+          "listed_count": 0,
+          "media_count": 205,
+          "tweet_count": 876
+        },
+        "url": "",
+        "username": "killyaxz",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-04T00:43:40.000Z",
+        "description": "Professional larper @Brave @Obscuravpn \nResearching @\n\nPhD in sleeping, prev a penguin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 20,
+                "username": "Brave"
+              },
+              {
+                "end": 38,
+                "start": 27,
+                "username": "Obscuravpn"
+              }
+            ]
+          }
+        },
+        "id": "1653923110108688384",
+        "is_identity_verified": false,
+        "location": "Pluto",
+        "most_recent_tweet_id": "2127464427020562589",
+        "name": "Keith",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653923110108688384/1789968230",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118000708850958336/gKyDjr2d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22084,
+          "following_count": 376,
+          "like_count": 127396,
+          "listed_count": 130,
+          "media_count": 4612,
+          "tweet_count": 18346
+        },
+        "url": "",
+        "username": "gnukeith",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

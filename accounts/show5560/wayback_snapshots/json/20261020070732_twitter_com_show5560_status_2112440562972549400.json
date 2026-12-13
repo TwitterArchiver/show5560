@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2112108327065071875",
+    "created_at": "2026-10-20T07:07:32.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T08:07:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112440562972549400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2052028487540871168",
+          "start": 0,
+          "username": "SophieKittjzqp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112440562972549400",
+    "in_reply_to_user_id": "2052028487540871168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112108327065071875",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SophieKittjzqp 难崩"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112108318621831168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-3U0qaEAAXFST.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2112108327065071875",
+        "created_at": "2026-10-20T07:07:32.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:07:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112440562972549400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2052028487540871168",
+              "start": 0,
+              "username": "SophieKittjzqp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112440562972549400",
+        "in_reply_to_user_id": "2052028487540871168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112108327065071875",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SophieKittjzqp 难崩"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112108318621831168"
+          ]
+        },
+        "author_id": "2052028487540871168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2112108327065071875",
+        "created_at": "2026-10-19T09:07:20.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:07:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112108327065071875"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tk8LCarWVe",
+              "end": 50,
+              "expanded_url": "https://x.com/SophieKittjzqp/status/2112108327065071875/photo/1",
+              "media_key": "3_2112108318621831168",
+              "start": 27,
+              "url": "https://t.co/tk8LCarWVe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112108327065071875",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112108318621831168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 85,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "新註冊了一個YouTube頻道，果然又刷到這個影片了 https://t.co/tk8LCarWVe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112440562972549400",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9427,
+          "following_count": 1726,
+          "like_count": 40007,
+          "listed_count": 21,
+          "media_count": 4611,
+          "tweet_count": 18625
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-06T14:12:13.000Z",
+        "description": "新人VTuber",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "b23.tv/Tycxkp3",
+                "end": 23,
+                "expanded_url": "https://b23.tv/Tycxkp3",
+                "start": 0,
+                "url": "https://t.co/58aKT0vWhj"
+              }
+            ]
+          }
+        },
+        "id": "2052028487540871168",
+        "is_identity_verified": false,
+        "location": "bilibili",
+        "most_recent_tweet_id": "2112291148295508267",
+        "name": "桜井まなこ(Sophie Kitty)",
+        "pinned_tweet_id": "2110587244579111097",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052028487540871168/1780394284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106472005730238464/J5kAvIcn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 217,
+          "following_count": 1244,
+          "like_count": 2377,
+          "listed_count": 0,
+          "media_count": 350,
+          "tweet_count": 1469
+        },
+        "url": "https://t.co/58aKT0vWhj",
+        "username": "SophieKittjzqp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

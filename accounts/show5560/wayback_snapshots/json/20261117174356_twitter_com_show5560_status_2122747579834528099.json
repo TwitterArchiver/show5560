@@ -1,0 +1,368 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2122673375088939323",
+    "created_at": "2026-11-17T17:43:56.000Z",
+    "display_text_range": [
+      8,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T18:43:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122747579834528099"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1330734749011230721",
+          "start": 0,
+          "username": "Acppla"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122747579834528099",
+    "in_reply_to_user_id": "1330734749011230721",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122673375088939323",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Acppla 博士也来到了都市了吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 575,
+        "media_key": "3_2122673310760869888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAITYaoAA6C0P.jpg",
+        "width": 575
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2122673332999131136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXVAJmObkAA_vgE.jpg",
+        "width": 426
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2122673375088939323",
+        "created_at": "2026-11-17T17:43:56.000Z",
+        "display_text_range": [
+          8,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T18:43:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122747579834528099"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1330734749011230721",
+              "start": 0,
+              "username": "Acppla"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122747579834528099",
+        "in_reply_to_user_id": "1330734749011230721",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122673375088939323",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Acppla 博士也来到了都市了吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122673310760869888",
+            "3_2122673332999131136"
+          ]
+        },
+        "author_id": "1330734749011230721",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1233113060732092416",
+              "name": "Arknights"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2122673375088939323",
+        "created_at": "2026-11-17T12:49:04.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T13:49:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122673375088939323"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MFMjidX7lu",
+              "end": 67,
+              "expanded_url": "https://x.com/Acppla/status/2122673375088939323/photo/1",
+              "media_key": "3_2122673310760869888",
+              "start": 44,
+              "url": "https://t.co/MFMjidX7lu"
+            },
+            {
+              "display_url": "pic.x.com/MFMjidX7lu",
+              "end": 67,
+              "expanded_url": "https://x.com/Acppla/status/2122673375088939323/photo/2",
+              "media_key": "3_2122673332999131136",
+              "start": 44,
+              "url": "https://t.co/MFMjidX7lu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122673375088939323",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122673310760869888"
+          },
+          {
+            "media_key": "3_2122673332999131136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 589,
+          "impression_count": 129131,
+          "like_count": 6182,
+          "quote_count": 25,
+          "reply_count": 40,
+          "retweet_count": 413
+        },
+        "reply_settings": "everyone",
+        "text": "wait, isn’t that the Doctor from Arknights? https://t.co/MFMjidX7lu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122747579834528099",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10465,
+          "following_count": 1733,
+          "like_count": 41416,
+          "listed_count": 21,
+          "media_count": 5642,
+          "tweet_count": 20282
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-23T04:47:56.000Z",
+        "description": "Lorem ipsum idiom\n\nfollows anything PM adjacent or whatever I feel like.\n\n@ArtAcca for Art",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 74,
+                "username": "ArtAcca"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "acca.straw.page",
+                "end": 23,
+                "expanded_url": "https://acca.straw.page/",
+                "start": 0,
+                "url": "https://t.co/xvI8OSyT0b"
+              }
+            ]
+          }
+        },
+        "id": "1330734749011230721",
+        "is_identity_verified": false,
+        "location": "20 Old | they/them",
+        "most_recent_tweet_id": "2122735348094808078",
+        "name": "Accapella",
+        "pinned_tweet_id": "1926443808046154228",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1330734749011230721/1777833210",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039539056858812416/WXlnr5lf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6278,
+          "following_count": 2335,
+          "like_count": 140581,
+          "listed_count": 17,
+          "media_count": 1991,
+          "tweet_count": 23158
+        },
+        "url": "https://t.co/xvI8OSyT0b",
+        "username": "Acppla",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

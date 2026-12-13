@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114762623371857920"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "conversation_id": "2114978654207791377",
+    "created_at": "2026-10-27T07:13:00.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T08:13:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114978654207791377"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cNnvu7rFdQ",
+          "end": 42,
+          "expanded_url": "https://x.com/show5560/status/2114978654207791377/photo/1",
+          "media_key": "3_2114762623371857920",
+          "start": 19,
+          "url": "https://t.co/cNnvu7rFdQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114978654207791377",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114762623371857920"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "老登的饭卡到手\n晚上准备吃满汉全席😋 https://t.co/cNnvu7rFdQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2114762623371857920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVklZsZaUAA3zYT.jpg",
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114762623371857920"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2114978654207791377",
+        "created_at": "2026-10-27T07:13:00.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T08:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114978654207791377"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cNnvu7rFdQ",
+              "end": 42,
+              "expanded_url": "https://x.com/show5560/status/2114978654207791377/photo/1",
+              "media_key": "3_2114762623371857920",
+              "start": 19,
+              "url": "https://t.co/cNnvu7rFdQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114978654207791377",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114762623371857920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老登的饭卡到手\n晚上准备吃满汉全席😋 https://t.co/cNnvu7rFdQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114978654207791377",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9695,
+          "following_count": 1727,
+          "like_count": 40435,
+          "listed_count": 20,
+          "media_count": 4882,
+          "tweet_count": 19087
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

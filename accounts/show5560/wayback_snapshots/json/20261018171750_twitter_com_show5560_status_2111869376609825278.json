@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2111759590643900509",
+    "created_at": "2026-10-18T17:17:50.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T18:17:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111869376609825278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1756909109788753920",
+          "start": 0,
+          "username": "__fanqie__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111869376609825278",
+    "in_reply_to_user_id": "1756909109788753920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111759590643900509",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@__fanqie__ 我去）好像还真没问题"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 164443,
+        "height": 720,
+        "media_key": "13_2111759419528904704",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111759419528904704/img/wPZ-1-LoT2zdpwLx.jpg",
+        "public_metrics": {
+          "view_count": 40058
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111759419528904704/vid/avc1/480x270/RCCRNBlL_Ed5oAf3.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111759419528904704/vid/avc1/640x360/2Op_D7UZvNhyxO-5.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111759419528904704/vid/avc1/1280x720/UI6_wWxl8RiLKI_v.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111759419528904704/pl/qGc1h9kyID78aI1Z.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2111759590643900509",
+        "created_at": "2026-10-18T17:17:50.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T18:17:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111869376609825278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1756909109788753920",
+              "start": 0,
+              "username": "__fanqie__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111869376609825278",
+        "in_reply_to_user_id": "1756909109788753920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111759590643900509",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__fanqie__ 我去）好像还真没问题"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111759419528904704"
+          ]
+        },
+        "author_id": "1756909109788753920",
+        "conversation_id": "2111759590643900509",
+        "created_at": "2026-10-18T10:01:35.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T11:01:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111759590643900509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QS6tWKu8k9",
+              "end": 40,
+              "expanded_url": "https://x.com/__fanqie__/status/2111759590643900509/video/1",
+              "media_key": "13_2111759419528904704",
+              "start": 17,
+              "url": "https://t.co/QS6tWKu8k9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111759590643900509",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111759419528904704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 200,
+          "impression_count": 69036,
+          "like_count": 685,
+          "quote_count": 1,
+          "reply_count": 37,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "笑不行了，真得给你们听下这神配乐 https://t.co/QS6tWKu8k9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111869376609825278",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9198,
+          "following_count": 1724,
+          "like_count": 39891,
+          "listed_count": 21,
+          "media_count": 4552,
+          "tweet_count": 18504
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T05:12:40.000Z",
+        "description": "这里是番茄🍅\n随机性评论/不讨论政治\n撸管理论发扬者/\n中推爱张tv爱Timtv爱许tv顶流博主\n评论区约炮广告均为诈骗，请勿相信",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/baozhefanqie_h…",
+                "end": 23,
+                "expanded_url": "http://telegram.me/baozhefanqie_home",
+                "start": 0,
+                "url": "https://t.co/ndOwWuNuE0"
+              }
+            ]
+          }
+        },
+        "id": "1756909109788753920",
+        "is_identity_verified": false,
+        "location": "番茄树上",
+        "most_recent_tweet_id": "2111839458626883842",
+        "name": "不包番茄籽的番茄",
+        "pinned_tweet_id": "2109839964666274211",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756909109788753920/1768587768",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043538335155859456/EL2nafA__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15646,
+          "following_count": 2718,
+          "like_count": 1572,
+          "listed_count": 32,
+          "media_count": 3513,
+          "tweet_count": 13096
+        },
+        "url": "https://t.co/ndOwWuNuE0",
+        "username": "__fanqie__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2130135492012507262",
+    "created_at": "2026-12-08T13:36:52.000Z",
+    "display_text_range": [
+      12,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T14:36:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130295549622657481"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1942403600602521600",
+          "start": 0,
+          "username": "jgy1472631"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130295549622657481",
+    "in_reply_to_user_id": "1942403600602521600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130135492012507262",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jgy1472631 那还说啥了，去吃鲸鲸吧（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 378,
+        "media_key": "16_2130135469296058368",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HY_C7GLaAAA6OvB.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HY_C7GLaAAA6OvB.mp4"
+          }
+        ],
+        "width": 328
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2130135492012507262",
+        "created_at": "2026-12-08T13:36:52.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:36:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130295549622657481"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1942403600602521600",
+              "start": 0,
+              "username": "jgy1472631"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130295549622657481",
+        "in_reply_to_user_id": "1942403600602521600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130135492012507262",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jgy1472631 那还说啥了，去吃鲸鲸吧（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2130135469296058368"
+          ]
+        },
+        "author_id": "1942403600602521600",
+        "conversation_id": "2130135492012507262",
+        "created_at": "2026-12-08T03:00:51.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T04:00:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130135492012507262"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S9K0iHNiFz",
+              "end": 43,
+              "expanded_url": "https://x.com/jgy1472631/status/2130135492012507262/photo/1",
+              "media_key": "16_2130135469296058368",
+              "start": 20,
+              "url": "https://t.co/S9K0iHNiFz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130135492012507262",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2130135469296058368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 9002,
+          "like_count": 420,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "饭饭～ 饭饭～\n\n我又没token了😭 https://t.co/S9K0iHNiFz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130295549622657481",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2129782318026141748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11440,
+          "following_count": 1719,
+          "like_count": 42085,
+          "listed_count": 21,
+          "media_count": 5996,
+          "tweet_count": 21069
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-08T02:01:33.000Z",
+        "description": "大二｜医学生｜二次元｜偶尔普及一些AI和医学知识｜混的圈子和语言区比较杂\nAI 爱好者｜有时间就更新 AI 画🎨，作品集在Pixiv\n偶尔分享或者吐槽日常\n侵权私信马上删",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/117802522",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/117802522",
+                "start": 0,
+                "url": "https://t.co/A5usub2VAa"
+              }
+            ]
+          }
+        },
+        "id": "1942403600602521600",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2130295201684148735",
+        "name": "jgy",
+        "pinned_tweet_id": "2118365450346418400",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1942403600602521600/1783139882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073084873363918848/78yMLdVL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5931,
+          "following_count": 6774,
+          "like_count": 36383,
+          "listed_count": 7,
+          "media_count": 777,
+          "tweet_count": 17102
+        },
+        "url": "https://t.co/A5usub2VAa",
+        "username": "jgy1472631",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

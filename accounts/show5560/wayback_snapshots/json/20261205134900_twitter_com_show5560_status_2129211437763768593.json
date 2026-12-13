@@ -1,0 +1,603 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128894524479209473",
+        "3_2128894534742589440",
+        "3_2128894542434971648",
+        "3_2128894552295849984",
+        "3_2128894560416014336",
+        "3_2128894567533682688",
+        "3_2128894574437580800",
+        "3_2128894581949497344",
+        "3_2128894589427949568",
+        "3_2128894596872871936",
+        "3_2128894604556808192",
+        "3_2128894612488282114",
+        "3_2128894619333398528",
+        "3_2128894626606231552"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2129211437763768593",
+    "created_at": "2026-12-05T13:49:00.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T14:49:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129211437763768593"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/1",
+          "media_key": "3_2128894524479209473",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/2",
+          "media_key": "3_2128894534742589440",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/3",
+          "media_key": "3_2128894542434971648",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/4",
+          "media_key": "3_2128894552295849984",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/5",
+          "media_key": "3_2128894560416014336",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/6",
+          "media_key": "3_2128894567533682688",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/7",
+          "media_key": "3_2128894574437580800",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/8",
+          "media_key": "3_2128894581949497344",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/9",
+          "media_key": "3_2128894589427949568",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/10",
+          "media_key": "3_2128894596872871936",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/11",
+          "media_key": "3_2128894604556808192",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/12",
+          "media_key": "3_2128894612488282114",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/13",
+          "media_key": "3_2128894619333398528",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        },
+        {
+          "display_url": "pic.x.com/GEmrnVPLpD",
+          "end": 110,
+          "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/14",
+          "media_key": "3_2128894626606231552",
+          "start": 87,
+          "url": "https://t.co/GEmrnVPLpD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129211437763768593",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128894524479209473"
+      },
+      {
+        "media_key": "3_2128894534742589440"
+      },
+      {
+        "media_key": "3_2128894542434971648"
+      },
+      {
+        "media_key": "3_2128894552295849984"
+      },
+      {
+        "media_key": "3_2128894560416014336"
+      },
+      {
+        "media_key": "3_2128894567533682688"
+      },
+      {
+        "media_key": "3_2128894574437580800"
+      },
+      {
+        "media_key": "3_2128894581949497344"
+      },
+      {
+        "media_key": "3_2128894589427949568"
+      },
+      {
+        "media_key": "3_2128894596872871936"
+      },
+      {
+        "media_key": "3_2128894604556808192"
+      },
+      {
+        "media_key": "3_2128894612488282114"
+      },
+      {
+        "media_key": "3_2128894619333398528"
+      },
+      {
+        "media_key": "3_2128894626606231552"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "AI少女们的终末旅行\n两千年后，人类从这片大陆上消失了。\n雪一直在下，车灯是唯一还亮着的暖色。\n一台半履带车、两个小家伙，还要在这里过下\n去一ー\n这片大陆，会怎么招待她们? https://t.co/GEmrnVPLpD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1393,
+        "media_key": "3_2128894524479209473",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaSmfbgAEpWgQ.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1402,
+        "media_key": "3_2128894534742589440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaTMuaQAA1-Il.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1411,
+        "media_key": "3_2128894542434971648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaTpYasAAU0Mi.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1413,
+        "media_key": "3_2128894552295849984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaUOHbwAAQOrc.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1404,
+        "media_key": "3_2128894560416014336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaUsXboAA9UZa.jpg",
+        "width": 1073
+      },
+      {
+        "height": 1402,
+        "media_key": "3_2128894567533682688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaVG4aoAAjPSF.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1369,
+        "media_key": "3_2128894574437580800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaVgmbwAARSip.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1401,
+        "media_key": "3_2128894581949497344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaV8lagAAVxxt.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1416,
+        "media_key": "3_2128894589427949568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaWYcaoAAe1R3.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1421,
+        "media_key": "3_2128894596872871936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaW0LbIAACBfB.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1425,
+        "media_key": "3_2128894604556808192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaXQzasAAwPl6.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1429,
+        "media_key": "3_2128894612488282114",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaXuWbYAIAdmL.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1418,
+        "media_key": "3_2128894619333398528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaYH2bkAAxSfZ.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1401,
+        "media_key": "3_2128894626606231552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYtaYi8aMAAQOI0.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128894524479209473",
+            "3_2128894534742589440",
+            "3_2128894542434971648",
+            "3_2128894552295849984",
+            "3_2128894560416014336",
+            "3_2128894567533682688",
+            "3_2128894574437580800",
+            "3_2128894581949497344",
+            "3_2128894589427949568",
+            "3_2128894596872871936",
+            "3_2128894604556808192",
+            "3_2128894612488282114",
+            "3_2128894619333398528",
+            "3_2128894626606231552"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2129211437763768593",
+        "created_at": "2026-12-05T13:49:00.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T14:49:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129211437763768593"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/1",
+              "media_key": "3_2128894524479209473",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/2",
+              "media_key": "3_2128894534742589440",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/3",
+              "media_key": "3_2128894542434971648",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/4",
+              "media_key": "3_2128894552295849984",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/5",
+              "media_key": "3_2128894560416014336",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/6",
+              "media_key": "3_2128894567533682688",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/7",
+              "media_key": "3_2128894574437580800",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/8",
+              "media_key": "3_2128894581949497344",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/9",
+              "media_key": "3_2128894589427949568",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/10",
+              "media_key": "3_2128894596872871936",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/11",
+              "media_key": "3_2128894604556808192",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/12",
+              "media_key": "3_2128894612488282114",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/13",
+              "media_key": "3_2128894619333398528",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            },
+            {
+              "display_url": "pic.x.com/GEmrnVPLpD",
+              "end": 110,
+              "expanded_url": "https://x.com/show5560/status/2129211437763768593/photo/14",
+              "media_key": "3_2128894626606231552",
+              "start": 87,
+              "url": "https://t.co/GEmrnVPLpD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129211437763768593",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128894524479209473"
+          },
+          {
+            "media_key": "3_2128894534742589440"
+          },
+          {
+            "media_key": "3_2128894542434971648"
+          },
+          {
+            "media_key": "3_2128894552295849984"
+          },
+          {
+            "media_key": "3_2128894560416014336"
+          },
+          {
+            "media_key": "3_2128894567533682688"
+          },
+          {
+            "media_key": "3_2128894574437580800"
+          },
+          {
+            "media_key": "3_2128894581949497344"
+          },
+          {
+            "media_key": "3_2128894589427949568"
+          },
+          {
+            "media_key": "3_2128894596872871936"
+          },
+          {
+            "media_key": "3_2128894604556808192"
+          },
+          {
+            "media_key": "3_2128894612488282114"
+          },
+          {
+            "media_key": "3_2128894619333398528"
+          },
+          {
+            "media_key": "3_2128894626606231552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "AI少女们的终末旅行\n两千年后，人类从这片大陆上消失了。\n雪一直在下，车灯是唯一还亮着的暖色。\n一台半履带车、两个小家伙，还要在这里过下\n去一ー\n这片大陆，会怎么招待她们? https://t.co/GEmrnVPLpD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129211437763768593",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11233,
+          "following_count": 1718,
+          "like_count": 42030,
+          "listed_count": 20,
+          "media_count": 5951,
+          "tweet_count": 20984
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

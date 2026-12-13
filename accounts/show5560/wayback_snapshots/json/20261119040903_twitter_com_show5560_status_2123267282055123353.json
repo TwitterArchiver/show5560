@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2123247797323563166",
+    "created_at": "2026-11-19T04:09:03.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T05:09:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123267282055123353"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2053323674711638016",
+          "start": 0,
+          "username": "Yukka_Hayase"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123267282055123353",
+    "in_reply_to_user_id": "2053323674711638016",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123247797323563166",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yukka_Hayase 第一个把他们图图了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2123247797323563166",
+        "created_at": "2026-11-19T04:09:03.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:09:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123267282055123353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2053323674711638016",
+              "start": 0,
+              "username": "Yukka_Hayase"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123267282055123353",
+        "in_reply_to_user_id": "2053323674711638016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123247797323563166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yukka_Hayase 第一个把他们图图了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053323674711638016",
+        "conversation_id": "2123247797323563166",
+        "created_at": "2026-11-19T02:51:37.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:51:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123247797323563166"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/show5560/statu…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/show5560/status/2123037254390362480",
+              "start": 14,
+              "url": "https://t.co/WsT3NxlEjV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123247797323563166",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123037254390362480",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这种人智械危机来了第一个图 https://t.co/WsT3NxlEjV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123267282055123353",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10573,
+          "following_count": 1732,
+          "like_count": 41477,
+          "listed_count": 21,
+          "media_count": 5693,
+          "tweet_count": 20368
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T03:58:18.000Z",
+        "description": "INTP/J 5w4 喵｜sensei 喵｜最爱優香喵\n数论・分析・抽象代数\nPython・Windows ちゃん・Vibe Coding\nEuler・Gauss・Riemann・Galois・Euclid\n好きなものだけ雑多に 🎧\nボカロ・電子・日式音乐 etc.\nGPT Pro 20x 欲しい喵\n「数学规范世界」",
+        "id": "2053323674711638016",
+        "is_identity_verified": false,
+        "location": "Kivitos",
+        "most_recent_tweet_id": "2123257517648343528",
+        "name": "Hayase_Yukka",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053323674711638016/1785152132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081705027866095616/5_02PEtT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 116,
+          "like_count": 864,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 777
+        },
+        "url": "",
+        "username": "Yukka_Hayase",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

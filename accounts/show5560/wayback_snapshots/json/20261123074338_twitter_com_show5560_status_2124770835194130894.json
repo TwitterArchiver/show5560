@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2124420579000467826",
+    "created_at": "2026-11-23T07:43:38.000Z",
+    "display_text_range": [
+      8,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T08:43:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124770835194130894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2464864688",
+          "start": 0,
+          "username": "TKWcos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124770835194130894",
+    "in_reply_to_user_id": "2464864688",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124420579000467826",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TKWcos 好可爱\n可惜了缺少了更可爱的关键要素（开玩笑的）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124420571710836736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt1QRpbUAAG4gf.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124420571715026944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt1QRqbQAAxWab.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2124420579000467826",
+        "created_at": "2026-11-23T07:43:38.000Z",
+        "display_text_range": [
+          8,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:43:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124770835194130894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2464864688",
+              "start": 0,
+              "username": "TKWcos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124770835194130894",
+        "in_reply_to_user_id": "2464864688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124420579000467826",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TKWcos 好可爱\n可惜了缺少了更可爱的关键要素（开玩笑的）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124420571710836736",
+            "3_2124420571715026944"
+          ]
+        },
+        "author_id": "2464864688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2124420579000467826",
+        "created_at": "2026-11-22T08:31:50.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:31:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124420579000467826"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qaPCJzNHnz",
+              "end": 39,
+              "expanded_url": "https://x.com/TKWcos/status/2124420579000467826/photo/1",
+              "media_key": "3_2124420571710836736",
+              "start": 16,
+              "url": "https://t.co/qaPCJzNHnz"
+            },
+            {
+              "display_url": "pic.x.com/qaPCJzNHnz",
+              "end": 39,
+              "expanded_url": "https://x.com/TKWcos/status/2124420579000467826/photo/2",
+              "media_key": "3_2124420571715026944",
+              "start": 16,
+              "url": "https://t.co/qaPCJzNHnz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124420579000467826",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124420571710836736"
+          },
+          {
+            "media_key": "3_2124420571715026944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3614,
+          "impression_count": 491103,
+          "like_count": 23523,
+          "quote_count": 26,
+          "reply_count": 38,
+          "retweet_count": 895
+        },
+        "reply_settings": "everyone",
+        "text": "尾鳥たんコスプレ撮影してきた！ https://t.co/qaPCJzNHnz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124770835194130894",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10713,
+          "following_count": 1725,
+          "like_count": 41796,
+          "listed_count": 21,
+          "media_count": 5824,
+          "tweet_count": 20612
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-04-26T16:45:14.000Z",
+        "description": "▶12/19acosta",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/tkwcos",
+                "end": 23,
+                "expanded_url": "https://lit.link/tkwcos",
+                "start": 0,
+                "url": "https://t.co/1LOKfFADvP"
+              }
+            ]
+          }
+        },
+        "id": "2464864688",
+        "is_identity_verified": false,
+        "location": "ifysk1090@gmail.com",
+        "most_recent_tweet_id": "2124686297826775250",
+        "name": "トキワ",
+        "pinned_tweet_id": "2118674305156599905",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2464864688/1576084388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1972994867967225856/FlTRes9q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89643,
+          "following_count": 1463,
+          "like_count": 39902,
+          "listed_count": 613,
+          "media_count": 7691,
+          "tweet_count": 42912
+        },
+        "url": "https://t.co/1LOKfFADvP",
+        "username": "TKWcos",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

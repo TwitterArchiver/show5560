@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124206648294277122"
+      ],
+      "media_source_tweet_id": [
+        "2124409294925996265"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124719824534393092",
+    "created_at": "2026-11-23T04:20:56.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:20:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124719824534393092"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1465701247021838341",
+          "start": 3,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VVpC4r28Zv",
+          "end": 49,
+          "expanded_url": "https://x.com/show5560/status/2124409294925996265/photo/1",
+          "media_key": "3_2124206648294277122",
+          "start": 26,
+          "url": "https://t.co/VVpC4r28Zv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124719824534393092",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124206648294277122"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124409294925996265",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @show5560: 今晚还能回家吃饭吗…… https://t.co/VVpC4r28Zv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1173,
+        "media_key": "3_2124206648294277122",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqysS0agAIdVQU.jpg",
+        "width": 1200
+      },
+      {
+        "height": 741,
+        "media_key": "3_2124206658528354304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqys48aIAAKodT.jpg",
+        "width": 1200
+      },
+      {
+        "height": 937,
+        "media_key": "3_2124206675930525696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqyt5xaMAAoT_B.jpg",
+        "width": 1200
+      },
+      {
+        "height": 728,
+        "media_key": "3_2124206683815817216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXqyuXJaMAAIwjK.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124206648294277122"
+          ],
+          "media_source_tweet_id": [
+            "2124409294925996265"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124719824534393092",
+        "created_at": "2026-11-23T04:20:56.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:20:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124719824534393092"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1465701247021838341",
+              "start": 3,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VVpC4r28Zv",
+              "end": 49,
+              "expanded_url": "https://x.com/show5560/status/2124409294925996265/photo/1",
+              "media_key": "3_2124206648294277122",
+              "start": 26,
+              "url": "https://t.co/VVpC4r28Zv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124719824534393092",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124206648294277122"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124409294925996265",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @show5560: 今晚还能回家吃饭吗…… https://t.co/VVpC4r28Zv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124206648294277122",
+            "3_2124206658528354304",
+            "3_2124206675930525696",
+            "3_2124206683815817216"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124409294925996265",
+        "created_at": "2026-11-22T07:47:00.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T08:47:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124409294925996265"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VVpC4r28Zv",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2124409294925996265/photo/1",
+              "media_key": "3_2124206648294277122",
+              "start": 12,
+              "url": "https://t.co/VVpC4r28Zv"
+            },
+            {
+              "display_url": "pic.x.com/VVpC4r28Zv",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2124409294925996265/photo/2",
+              "media_key": "3_2124206658528354304",
+              "start": 12,
+              "url": "https://t.co/VVpC4r28Zv"
+            },
+            {
+              "display_url": "pic.x.com/VVpC4r28Zv",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2124409294925996265/photo/3",
+              "media_key": "3_2124206675930525696",
+              "start": 12,
+              "url": "https://t.co/VVpC4r28Zv"
+            },
+            {
+              "display_url": "pic.x.com/VVpC4r28Zv",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2124409294925996265/photo/4",
+              "media_key": "3_2124206683815817216",
+              "start": 12,
+              "url": "https://t.co/VVpC4r28Zv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124409294925996265",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124206648294277122"
+          },
+          {
+            "media_key": "3_2124206658528354304"
+          },
+          {
+            "media_key": "3_2124206675930525696"
+          },
+          {
+            "media_key": "3_2124206683815817216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 14633,
+          "like_count": 352,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "今晚还能回家吃饭吗…… https://t.co/VVpC4r28Zv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124719824534393092",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10714,
+          "following_count": 1725,
+          "like_count": 41767,
+          "listed_count": 21,
+          "media_count": 5820,
+          "tweet_count": 20599
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

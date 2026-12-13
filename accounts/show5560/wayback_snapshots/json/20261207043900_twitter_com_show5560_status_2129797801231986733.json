@@ -1,0 +1,341 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129622773899403264",
+        "3_2129622781709230080",
+        "3_2129622791528050688"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A section of a government, like The Supreme Court",
+          "id": "88",
+          "name": "Political Body"
+        },
+        "entity": {
+          "id": "1376646790158589952",
+          "name": "Imperial Household Agency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Political Body",
+          "id": "1068583660914266113",
+          "name": "Government institutions"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1324117227465891840",
+          "name": "Japanese imperial family"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1376646790158589952",
+          "name": "Imperial Household Agency"
+        }
+      }
+    ],
+    "conversation_id": "2129797801231986733",
+    "created_at": "2026-12-07T04:39:00.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T05:39:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129797801231986733"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Ur5gyXF9BM",
+          "end": 36,
+          "expanded_url": "https://x.com/show5560/status/2129797801231986733/photo/1",
+          "media_key": "3_2129622773899403264",
+          "start": 13,
+          "url": "https://t.co/Ur5gyXF9BM"
+        },
+        {
+          "display_url": "pic.x.com/Ur5gyXF9BM",
+          "end": 36,
+          "expanded_url": "https://x.com/show5560/status/2129797801231986733/photo/2",
+          "media_key": "3_2129622781709230080",
+          "start": 13,
+          "url": "https://t.co/Ur5gyXF9BM"
+        },
+        {
+          "display_url": "pic.x.com/Ur5gyXF9BM",
+          "end": 36,
+          "expanded_url": "https://x.com/show5560/status/2129797801231986733/photo/3",
+          "media_key": "3_2129622791528050688",
+          "start": 13,
+          "url": "https://t.co/Ur5gyXF9BM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129797801231986733",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129622773899403264"
+      },
+      {
+        "media_key": "3_2129622781709230080"
+      },
+      {
+        "media_key": "3_2129622791528050688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "中国皇室都是龙娘——元批 https://t.co/Ur5gyXF9BM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1303,
+        "media_key": "3_2129622773899403264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3woS_bIAAzTfC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1367,
+        "media_key": "3_2129622781709230080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3wowFboAAqA2V.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1419,
+        "media_key": "3_2129622791528050688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3wpUqa8AAGdxr.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129622773899403264",
+            "3_2129622781709230080",
+            "3_2129622791528050688"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A section of a government, like The Supreme Court",
+              "id": "88",
+              "name": "Political Body"
+            },
+            "entity": {
+              "id": "1376646790158589952",
+              "name": "Imperial Household Agency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Political Body",
+              "id": "1068583660914266113",
+              "name": "Government institutions"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1324117227465891840",
+              "name": "Japanese imperial family"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1376646790158589952",
+              "name": "Imperial Household Agency"
+            }
+          }
+        ],
+        "conversation_id": "2129797801231986733",
+        "created_at": "2026-12-07T04:39:00.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:39:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129797801231986733"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ur5gyXF9BM",
+              "end": 36,
+              "expanded_url": "https://x.com/show5560/status/2129797801231986733/photo/1",
+              "media_key": "3_2129622773899403264",
+              "start": 13,
+              "url": "https://t.co/Ur5gyXF9BM"
+            },
+            {
+              "display_url": "pic.x.com/Ur5gyXF9BM",
+              "end": 36,
+              "expanded_url": "https://x.com/show5560/status/2129797801231986733/photo/2",
+              "media_key": "3_2129622781709230080",
+              "start": 13,
+              "url": "https://t.co/Ur5gyXF9BM"
+            },
+            {
+              "display_url": "pic.x.com/Ur5gyXF9BM",
+              "end": 36,
+              "expanded_url": "https://x.com/show5560/status/2129797801231986733/photo/3",
+              "media_key": "3_2129622791528050688",
+              "start": 13,
+              "url": "https://t.co/Ur5gyXF9BM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129797801231986733",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129622773899403264"
+          },
+          {
+            "media_key": "3_2129622781709230080"
+          },
+          {
+            "media_key": "3_2129622791528050688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "中国皇室都是龙娘——元批 https://t.co/Ur5gyXF9BM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129797801231986733",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2129782318026141748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11340,
+          "following_count": 1722,
+          "like_count": 42048,
+          "listed_count": 20,
+          "media_count": 5976,
+          "tweet_count": 21025
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

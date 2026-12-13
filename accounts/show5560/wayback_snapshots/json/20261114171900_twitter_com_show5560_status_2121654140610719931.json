@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121300053189144576"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121654140610719931",
+    "created_at": "2026-11-14T17:19:00.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T18:19:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121654140610719931"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/RfPUJAy28S",
+          "end": 37,
+          "expanded_url": "https://x.com/show5560/status/2121654140610719931/video/1",
+          "media_key": "13_2121300053189144576",
+          "start": 14,
+          "url": "https://t.co/RfPUJAy28S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121654140610719931",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121300053189144576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不是？谁家身高横着量啊（） https://t.co/RfPUJAy28S"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 29666,
+        "height": 1920,
+        "media_key": "13_2121300053189144576",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121300053189144576/img/k3aaNPGfPRahnK9F.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121300053189144576/pl/MU4YGO-1AsUrX5EL.m3u8"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121300053189144576/vid/avc1/480x852/JUZaycnmmwoqWtkl.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121300053189144576/vid/avc1/320x568/YLOLXO60SZx9iu8u.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121300053189144576/vid/avc1/1080x1920/gGa8MazaUHg7Nw6R.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121300053189144576/vid/avc1/720x1280/fiaAHsL83RiJ2tUR.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121300053189144576"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121654140610719931",
+        "created_at": "2026-11-14T17:19:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:19:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121654140610719931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RfPUJAy28S",
+              "end": 37,
+              "expanded_url": "https://x.com/show5560/status/2121654140610719931/video/1",
+              "media_key": "13_2121300053189144576",
+              "start": 14,
+              "url": "https://t.co/RfPUJAy28S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121654140610719931",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121300053189144576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不是？谁家身高横着量啊（） https://t.co/RfPUJAy28S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121654140610719931",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10396,
+          "following_count": 1734,
+          "like_count": 41252,
+          "listed_count": 21,
+          "media_count": 5554,
+          "tweet_count": 20135
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

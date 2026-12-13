@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2112550399177830754",
+    "created_at": "2026-10-21T11:21:34.000Z",
+    "display_text_range": [
+      11,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T12:21:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112866881753456806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1534960200116908032",
+          "start": 0,
+          "username": "kotomi0km"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112866881753456806",
+    "in_reply_to_user_id": "1534960200116908032",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112550399177830754",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kotomi0km 我看你就是想穿了（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2112550384053170176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFJYauasAAnIWl.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2112550392181731328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFJY5AasAAzH5T.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2112550399177830754",
+        "created_at": "2026-10-21T11:21:34.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:21:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112866881753456806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1534960200116908032",
+              "start": 0,
+              "username": "kotomi0km"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112866881753456806",
+        "in_reply_to_user_id": "1534960200116908032",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112550399177830754",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kotomi0km 我看你就是想穿了（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112550384053170176",
+            "3_2112550392181731328"
+          ]
+        },
+        "author_id": "1534960200116908032",
+        "conversation_id": "2112550399177830754",
+        "created_at": "2026-10-20T14:23:59.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T15:23:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112550399177830754"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bDb0KkuCYQ",
+              "end": 89,
+              "expanded_url": "https://x.com/kotomi0km/status/2112550399177830754/photo/1",
+              "media_key": "3_2112550384053170176",
+              "start": 66,
+              "url": "https://t.co/bDb0KkuCYQ"
+            },
+            {
+              "display_url": "pic.x.com/bDb0KkuCYQ",
+              "end": 89,
+              "expanded_url": "https://x.com/kotomi0km/status/2112550399177830754/photo/1",
+              "media_key": "3_2112550392181731328",
+              "start": 66,
+              "url": "https://t.co/bDb0KkuCYQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112550399177830754",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112550384053170176"
+          },
+          {
+            "media_key": "3_2112550392181731328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 2828,
+          "like_count": 118,
+          "quote_count": 0,
+          "reply_count": 28,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "（在群友强烈要求下随便糊弄了两张）\n只是你们这些变态想看而已啦！才，才不是我自己喜欢……呜，那里不要看啦！\n（加了滤镜和光腿神器） https://t.co/bDb0KkuCYQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112866881753456806",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9596,
+          "following_count": 1727,
+          "like_count": 40076,
+          "listed_count": 21,
+          "media_count": 4657,
+          "tweet_count": 18697
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-09T18:07:06.000Z",
+        "description": "from ■■ to ■■\nbuilding myself without reality\nsearching for all the kawaii things\nwish for more connection\nNO POLITICAL PARTICIPATION!!!",
+        "id": "1534960200116908032",
+        "is_identity_verified": false,
+        "location": "an unreachable non-existance",
+        "most_recent_tweet_id": "2112838891694895300",
+        "name": "空明kotomi",
+        "pinned_tweet_id": "2109498621356040543",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1534960200116908032/1786259653",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086350317063684096/Fmn9vu_n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 676,
+          "like_count": 2742,
+          "listed_count": 1,
+          "media_count": 56,
+          "tweet_count": 812
+        },
+        "url": "",
+        "username": "kotomi0km",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

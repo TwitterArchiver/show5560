@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2128159362661417277",
+    "created_at": "2026-12-04T14:45:02.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T15:45:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128863152553226485"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "320757972",
+          "start": 0,
+          "username": "Happy_zoo_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128863152553226485",
+    "in_reply_to_user_id": "320757972",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128159362661417277",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Happy_zoo_ 这是傻猫？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 608,
+        "media_key": "16_2128159263298289664",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYi9kxJaAAAz7GO.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYi9kxJaAAAz7GO.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128159362661417277",
+        "created_at": "2026-12-04T14:45:02.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:45:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128863152553226485"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "320757972",
+              "start": 0,
+              "username": "Happy_zoo_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128863152553226485",
+        "in_reply_to_user_id": "320757972",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128159362661417277",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Happy_zoo_ 这是傻猫？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2128159263298289664"
+          ]
+        },
+        "author_id": "320757972",
+        "conversation_id": "2128159362661417277",
+        "created_at": "2026-12-02T16:08:26.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T17:08:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128159362661417277"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/b7pRUolMZZ",
+              "end": 136,
+              "expanded_url": "https://x.com/Happy_zoo_/status/2128159362661417277/photo/1",
+              "media_key": "16_2128159263298289664",
+              "start": 113,
+              "url": "https://t.co/b7pRUolMZZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128159362661417277",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2128159263298289664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31886,
+          "impression_count": 6770923,
+          "like_count": 319210,
+          "quote_count": 1368,
+          "reply_count": 952,
+          "retweet_count": 41683
+        },
+        "reply_settings": "everyone",
+        "text": "？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？ https://t.co/b7pRUolMZZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128863152553226485",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11176,
+          "following_count": 1719,
+          "like_count": 42003,
+          "listed_count": 20,
+          "media_count": 5935,
+          "tweet_count": 20945
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-20T13:41:14.000Z",
+        "description": "Funny and humorous animals (photos and videos)—hoping to bring you some joy!",
+        "id": "320757972",
+        "is_identity_verified": false,
+        "location": "Perth, Western Australia",
+        "most_recent_tweet_id": "2128856863487987779",
+        "name": "Happy zoo",
+        "pinned_tweet_id": "2128159362661417277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/320757972/1795765019",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125792128433524736/cWJ3y6c7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2811,
+          "following_count": 1749,
+          "like_count": 66,
+          "listed_count": 0,
+          "media_count": 197,
+          "tweet_count": 387
+        },
+        "url": "",
+        "username": "Happy_zoo_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

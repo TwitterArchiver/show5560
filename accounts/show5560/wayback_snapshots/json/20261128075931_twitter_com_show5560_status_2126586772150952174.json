@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2126475988486045895",
+    "created_at": "2026-11-28T07:59:31.000Z",
+    "display_text_range": [
+      13,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:59:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126586772150952174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1850398046179545088",
+          "start": 0,
+          "username": "XingYe26053"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126586772150952174",
+    "in_reply_to_user_id": "1850398046179545088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126475988486045895",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XingYe26053 现实中谁不喜欢抱着这样的萌物睡觉🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126475926452207616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLClquagAAIInE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126475967875182593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLCoFCa8AEdP1V.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2126475988486045895",
+        "created_at": "2026-11-28T07:59:31.000Z",
+        "display_text_range": [
+          13,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:59:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126586772150952174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1850398046179545088",
+              "start": 0,
+              "username": "XingYe26053"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126586772150952174",
+        "in_reply_to_user_id": "1850398046179545088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126475988486045895",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XingYe26053 现实中谁不喜欢抱着这样的萌物睡觉🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126475926452207616",
+            "3_2126475967875182593"
+          ]
+        },
+        "author_id": "1850398046179545088",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2126475988486045895",
+        "created_at": "2026-11-28T00:39:18.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:39:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126475988486045895"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 33,
+              "start": 29,
+              "tag": "尾鸟绽"
+            },
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/102lRgyC1S",
+              "end": 66,
+              "expanded_url": "https://x.com/XingYe26053/status/2126475988486045895/photo/1",
+              "media_key": "3_2126475926452207616",
+              "start": 43,
+              "url": "https://t.co/102lRgyC1S"
+            },
+            {
+              "display_url": "pic.x.com/102lRgyC1S",
+              "end": 66,
+              "expanded_url": "https://x.com/XingYe26053/status/2126475988486045895/photo/2",
+              "media_key": "3_2126475967875182593",
+              "start": 43,
+              "url": "https://t.co/102lRgyC1S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126475988486045895",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126475926452207616"
+          },
+          {
+            "media_key": "3_2126475967875182593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 7622,
+          "like_count": 402,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "网上骂我两句死胖子得了，现在降温了谁不想抱着我这种猪睡觉\n#尾鸟绽 #cosplay https://t.co/102lRgyC1S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126586772150952174",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11076,
+          "following_count": 1722,
+          "like_count": 41898,
+          "listed_count": 22,
+          "media_count": 5813,
+          "tweet_count": 20697
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-27T04:44:17.000Z",
+        "description": "凑底边，有想看我拍的可以私我",
+        "id": "1850398046179545088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126475988486045895",
+        "name": "大剑呆猫ailo",
+        "pinned_tweet_id": "1996126706051285246",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1850398046179545088/1730004998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066176521057021952/0vZxdJ54_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4787,
+          "following_count": 568,
+          "like_count": 4580,
+          "listed_count": 20,
+          "media_count": 83,
+          "tweet_count": 300
+        },
+        "url": "",
+        "username": "XingYe26053",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

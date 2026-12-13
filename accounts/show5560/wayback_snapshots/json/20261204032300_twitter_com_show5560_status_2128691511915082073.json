@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128514970203873280"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "conversation_id": "2128691511915082073",
+    "created_at": "2026-12-04T03:23:00.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T04:23:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128691511915082073"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/OV7EuY32aT",
+          "end": 83,
+          "expanded_url": "https://x.com/show5560/status/2128691511915082073/photo/1",
+          "media_key": "3_2128514970203873280",
+          "start": 60,
+          "url": "https://t.co/OV7EuY32aT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128691511915082073",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128514970203873280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我们这小门小户你可真敢挂啊\n我一月19.9的会员都舍不得开，你扔个垃圾要我45，下次去豪宅门口挂，比较精准(￣ェ￣;) https://t.co/OV7EuY32aT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1324,
+        "media_key": "3_2128514970203873280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYoBFooaYAAYLN9.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128514970203873280"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2128691511915082073",
+        "created_at": "2026-12-04T03:23:00.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T04:23:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128691511915082073"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OV7EuY32aT",
+              "end": 83,
+              "expanded_url": "https://x.com/show5560/status/2128691511915082073/photo/1",
+              "media_key": "3_2128514970203873280",
+              "start": 60,
+              "url": "https://t.co/OV7EuY32aT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128691511915082073",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128514970203873280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们这小门小户你可真敢挂啊\n我一月19.9的会员都舍不得开，你扔个垃圾要我45，下次去豪宅门口挂，比较精准(￣ェ￣;) https://t.co/OV7EuY32aT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128691511915082073",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11156,
+          "following_count": 1720,
+          "like_count": 42010,
+          "listed_count": 20,
+          "media_count": 5920,
+          "tweet_count": 20914
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

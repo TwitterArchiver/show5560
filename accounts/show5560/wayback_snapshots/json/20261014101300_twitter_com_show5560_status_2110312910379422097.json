@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110102928279445504",
+        "3_2110102945362771968",
+        "3_2110102962249056256"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1631434932688920576",
+          "name": "OpenAI"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1620189216029163524",
+          "name": "ChatGPT"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for individual and types of technology, e.g., food technology, 3D printing",
+          "id": "165",
+          "name": "Technology"
+        },
+        "entity": {
+          "description": "Artificial Intelligence",
+          "id": "898262889378619392",
+          "name": "Artificial intelligence"
+        }
+      }
+    ],
+    "conversation_id": "2110312910379422097",
+    "created_at": "2026-10-14T10:13:00.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T11:13:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110312910379422097"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JLQEIpHJcp",
+          "end": 89,
+          "expanded_url": "https://x.com/show5560/status/2110312910379422097/photo/1",
+          "media_key": "3_2110102928279445504",
+          "start": 66,
+          "url": "https://t.co/JLQEIpHJcp"
+        },
+        {
+          "display_url": "pic.x.com/JLQEIpHJcp",
+          "end": 89,
+          "expanded_url": "https://x.com/show5560/status/2110312910379422097/photo/1",
+          "media_key": "3_2110102945362771968",
+          "start": 66,
+          "url": "https://t.co/JLQEIpHJcp"
+        },
+        {
+          "display_url": "pic.x.com/JLQEIpHJcp",
+          "end": 89,
+          "expanded_url": "https://x.com/show5560/status/2110312910379422097/photo/1",
+          "media_key": "3_2110102962249056256",
+          "start": 66,
+          "url": "https://t.co/JLQEIpHJcp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110312910379422097",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110102928279445504"
+      },
+      {
+        "media_key": "3_2110102945362771968"
+      },
+      {
+        "media_key": "3_2110102962249056256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不是？ 这书是豆包做的吧.....\n教如何使用豆包，可是书里教的都是一堆没用的 \n还不如教教怎么用chatgpt，Gemini呢😠 https://t.co/JLQEIpHJcp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1703,
+        "media_key": "3_2110102928279445504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUiXbveboAAoGOa.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1309,
+        "media_key": "3_2110102945362771968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUiXcvHagAA0Gj-.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1345,
+        "media_key": "3_2110102962249056256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUiXduBawAA7A33.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110102928279445504",
+            "3_2110102945362771968",
+            "3_2110102962249056256"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1620189216029163524",
+              "name": "ChatGPT"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2110312910379422097",
+        "created_at": "2026-10-14T10:13:00.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110312910379422097"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JLQEIpHJcp",
+              "end": 89,
+              "expanded_url": "https://x.com/show5560/status/2110312910379422097/photo/1",
+              "media_key": "3_2110102928279445504",
+              "start": 66,
+              "url": "https://t.co/JLQEIpHJcp"
+            },
+            {
+              "display_url": "pic.x.com/JLQEIpHJcp",
+              "end": 89,
+              "expanded_url": "https://x.com/show5560/status/2110312910379422097/photo/1",
+              "media_key": "3_2110102945362771968",
+              "start": 66,
+              "url": "https://t.co/JLQEIpHJcp"
+            },
+            {
+              "display_url": "pic.x.com/JLQEIpHJcp",
+              "end": 89,
+              "expanded_url": "https://x.com/show5560/status/2110312910379422097/photo/1",
+              "media_key": "3_2110102962249056256",
+              "start": 66,
+              "url": "https://t.co/JLQEIpHJcp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110312910379422097",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110102928279445504"
+          },
+          {
+            "media_key": "3_2110102945362771968"
+          },
+          {
+            "media_key": "3_2110102962249056256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不是？ 这书是豆包做的吧.....\n教如何使用豆包，可是书里教的都是一堆没用的 \n还不如教教怎么用chatgpt，Gemini呢😠 https://t.co/JLQEIpHJcp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110312910379422097",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9050,
+          "following_count": 1724,
+          "like_count": 39641,
+          "listed_count": 21,
+          "media_count": 4401,
+          "tweet_count": 18217
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

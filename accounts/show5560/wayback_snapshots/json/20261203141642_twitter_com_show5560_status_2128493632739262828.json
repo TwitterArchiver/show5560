@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2128176685648646325",
+    "created_at": "2026-12-03T14:16:42.000Z",
+    "display_text_range": [
+      14,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T15:16:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128493632739262828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2122617520423309312",
+          "start": 0,
+          "username": "escapeSNSyyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128493632739262828",
+    "in_reply_to_user_id": "2122617520423309312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128176685648646325",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@escapeSNSyyy 为什么要偷拍我，然后还把视频放网上了😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17113,
+        "height": 1280,
+        "media_key": "13_2128176656280076289",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128176656280076289/img/JHNNcuCFq11skk_h.jpg",
+        "public_metrics": {
+          "view_count": 271092
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128176656280076289/vid/avc1/320x710/ohtYGoRdB-eu6BCr.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128176656280076289/vid/avc1/480x1066/GnLCqY5zc6PjuUC-.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128176656280076289/vid/avc1/576x1280/minqm8bXHtNcy_SU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128176656280076289/pl/WwiL-oLv_imqaGyb.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2128176685648646325",
+        "created_at": "2026-12-03T14:16:42.000Z",
+        "display_text_range": [
+          14,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T15:16:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128493632739262828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2122617520423309312",
+              "start": 0,
+              "username": "escapeSNSyyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128493632739262828",
+        "in_reply_to_user_id": "2122617520423309312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128176685648646325",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@escapeSNSyyy 为什么要偷拍我，然后还把视频放网上了😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128176656280076289"
+          ]
+        },
+        "author_id": "2122617520423309312",
+        "conversation_id": "2128176685648646325",
+        "created_at": "2026-12-02T17:17:16.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:17:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128176685648646325"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/U48vimJOuC",
+              "end": 37,
+              "expanded_url": "https://x.com/escapeSNSyyy/status/2128176685648646325/video/1",
+              "media_key": "13_2128176656280076289",
+              "start": 14,
+              "url": "https://t.co/U48vimJOuC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128176685648646325",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128176656280076289"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2480,
+          "impression_count": 541940,
+          "like_count": 18577,
+          "quote_count": 56,
+          "reply_count": 86,
+          "retweet_count": 1236
+        },
+        "reply_settings": "everyone",
+        "text": "“虚假的社畜与真实的社畜” https://t.co/U48vimJOuC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128493632739262828",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11126,
+          "following_count": 1719,
+          "like_count": 41987,
+          "listed_count": 20,
+          "media_count": 5914,
+          "tweet_count": 20889
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T09:10:17.000Z",
+        "description": "",
+        "id": "2122617520423309312",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128489223535878569",
+        "name": "escape SNS",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122617520423309312/1795019258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123090767363350528/LTysrxzg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 658,
+          "following_count": 785,
+          "like_count": 254,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 255
+        },
+        "url": "",
+        "username": "escapeSNSyyy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

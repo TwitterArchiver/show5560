@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2128337908616851456"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2128417708781842883",
+    "created_at": "2026-12-03T09:15:00.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T10:15:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128417708781842883"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EY35w6yw2d",
+          "end": 42,
+          "expanded_url": "https://x.com/show5560/status/2128417708781842883/video/1",
+          "media_key": "13_2128337908616851456",
+          "start": 19,
+          "url": "https://t.co/EY35w6yw2d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128417708781842883",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2128337908616851456"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "可爱的克劳德🥰\n另外两小只也好可爱！ https://t.co/EY35w6yw2d"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 68266,
+        "height": 720,
+        "media_key": "13_2128337908616851456",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128337908616851456/img/bK0p04oDvi99UseL.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128337908616851456/vid/avc1/480x270/Y3Jm4IK88GGr9C-8.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128337908616851456/vid/avc1/640x360/csOsJ7fnW4ILerex.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128337908616851456/vid/avc1/1280x720/ZM1SwiVtThT5-GpH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128337908616851456/pl/OaCR-kbmXO602VVV.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128337908616851456"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2128417708781842883",
+        "created_at": "2026-12-03T09:15:00.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128417708781842883"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EY35w6yw2d",
+              "end": 42,
+              "expanded_url": "https://x.com/show5560/status/2128417708781842883/video/1",
+              "media_key": "13_2128337908616851456",
+              "start": 19,
+              "url": "https://t.co/EY35w6yw2d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128417708781842883",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128337908616851456"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "可爱的克劳德🥰\n另外两小只也好可爱！ https://t.co/EY35w6yw2d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128417708781842883",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2127957173376532807",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11113,
+          "following_count": 1720,
+          "like_count": 41974,
+          "listed_count": 20,
+          "media_count": 5909,
+          "tweet_count": 20876
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

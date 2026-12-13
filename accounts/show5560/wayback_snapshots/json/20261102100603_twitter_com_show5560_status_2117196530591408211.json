@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2116832063831810212",
+    "created_at": "2026-11-02T10:06:03.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T11:06:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117196530591408211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1815768206910668800",
+          "start": 0,
+          "username": "aoidailylife"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117196530591408211",
+    "in_reply_to_user_id": "1815768206910668800",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116832063831810212",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aoidailylife 可爱捏"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2116832056823123969",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWB_ikwaEAEBVfG.jpg",
+        "width": 1024
+      },
+      {
+        "height": 700,
+        "media_key": "3_2116832057016102912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWB_ileasAAh4ds.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2116832063831810212",
+        "created_at": "2026-11-02T10:06:03.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:06:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117196530591408211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1815768206910668800",
+              "start": 0,
+              "username": "aoidailylife"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117196530591408211",
+        "in_reply_to_user_id": "1815768206910668800",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116832063831810212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aoidailylife 可爱捏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116832056823123969",
+            "3_2116832057016102912"
+          ]
+        },
+        "author_id": "1815768206910668800",
+        "conversation_id": "2116832063831810212",
+        "created_at": "2026-11-01T09:57:47.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T10:57:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116832063831810212"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bp19TvulsX",
+              "end": 23,
+              "expanded_url": "https://x.com/aoidailylife/status/2116832063831810212/photo/1",
+              "media_key": "3_2116832056823123969",
+              "start": 0,
+              "url": "https://t.co/Bp19TvulsX"
+            },
+            {
+              "display_url": "pic.x.com/Bp19TvulsX",
+              "end": 23,
+              "expanded_url": "https://x.com/aoidailylife/status/2116832063831810212/photo/1",
+              "media_key": "3_2116832057016102912",
+              "start": 0,
+              "url": "https://t.co/Bp19TvulsX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116832063831810212",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2116832056823123969"
+          },
+          {
+            "media_key": "3_2116832057016102912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 4403,
+          "like_count": 156,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/Bp19TvulsX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117196530591408211",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9747,
+          "following_count": 1732,
+          "like_count": 40699,
+          "listed_count": 20,
+          "media_count": 5092,
+          "tweet_count": 19427
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-23T15:17:41.000Z",
+        "description": "intp | 🏳️‍⚧️ | 赛博猫猫 | 热爱探索一切未知的东西 | 全职维修炼丹炉的三流魔法使 | 日本語の勉強をしています",
+        "id": "1815768206910668800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116832063831810212",
+        "name": "aoi今天吃什么",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1815768206910668800/1767280018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105628154866147328/GVFWN2lO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3376,
+          "following_count": 5456,
+          "like_count": 124203,
+          "listed_count": 7,
+          "media_count": 212,
+          "tweet_count": 4041
+        },
+        "url": "",
+        "username": "aoidailylife",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

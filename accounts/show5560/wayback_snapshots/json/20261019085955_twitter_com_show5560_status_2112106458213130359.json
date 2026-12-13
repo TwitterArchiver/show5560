@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2112105685404315766",
+    "created_at": "2026-10-19T08:59:55.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T09:59:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112106458213130359"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1945314547126185984",
+          "start": 0,
+          "username": "pysimpom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112106458213130359",
+    "in_reply_to_user_id": "1945314547126185984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112105685404315766",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pysimpom 唔，比我画的好太多了（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 803,
+        "media_key": "3_2112105429287546880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-0spDbsAAydGc.png",
+        "width": 653
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2112105685404315766",
+        "created_at": "2026-10-19T08:59:55.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:59:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112106458213130359"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1945314547126185984",
+              "start": 0,
+              "username": "pysimpom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112106458213130359",
+        "in_reply_to_user_id": "1945314547126185984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112105685404315766",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pysimpom 唔，比我画的好太多了（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112105429287546880"
+          ]
+        },
+        "author_id": "1945314547126185984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1407086410884993026",
+              "name": "Blue Archive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1407086410884993026",
+              "name": "Blue Archive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900085583577097",
+              "name": "Idol games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491900373098921986",
+              "name": "Gacha games"
+            }
+          }
+        ],
+        "conversation_id": "2112105685404315766",
+        "created_at": "2026-10-19T08:56:51.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:56:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112105685404315766"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 75,
+              "start": 63,
+              "tag": "BlueArchive"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/z2j0Yci28c",
+              "end": 99,
+              "expanded_url": "https://x.com/pysimpom/status/2112105685404315766/photo/1",
+              "media_key": "3_2112105429287546880",
+              "start": 76,
+              "url": "https://t.co/z2j0Yci28c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112105685404315766",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112105429287546880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "画涩图还是吃力不讨好啊，画了一下午结果却不尽人意......\n羡慕那些能把图画得超级涩的......\n光环和塑造明天再补上吧\n#BlueArchive https://t.co/z2j0Yci28c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112106458213130359",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9332,
+          "following_count": 1725,
+          "like_count": 39938,
+          "listed_count": 21,
+          "media_count": 4577,
+          "tweet_count": 18545
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-16T02:48:34.000Z",
+        "description": "计算机视觉|深度学习|控制|航天方向 \n特摄,BA,StellaSora,美漫厨 | 人类小画家 |\ngithub:https://t.co/GbsMIU43kQ|\npixiv: https://t.co/uBOpnioxoi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/evilmordy",
+                "end": 81,
+                "expanded_url": "http://github.com/evilmordy",
+                "start": 58,
+                "url": "https://t.co/GbsMIU43kQ"
+              },
+              {
+                "display_url": "pixiv.net/users/124402039",
+                "end": 113,
+                "expanded_url": "https://www.pixiv.net/users/124402039",
+                "start": 90,
+                "url": "https://t.co/uBOpnioxoi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "evilmordy.github.io",
+                "end": 23,
+                "expanded_url": "https://evilmordy.github.io/",
+                "start": 0,
+                "url": "https://t.co/FSqpXOQBRV"
+              }
+            ]
+          }
+        },
+        "id": "1945314547126185984",
+        "is_identity_verified": true,
+        "location": "基沃托斯",
+        "most_recent_tweet_id": "2112105685404315766",
+        "name": "时针",
+        "pinned_tweet_id": "2107854675911553029",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945314547126185984/1756868477",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051128729565626368/v82xhxsN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 415,
+          "following_count": 1744,
+          "like_count": 12651,
+          "listed_count": 1,
+          "media_count": 494,
+          "tweet_count": 3460
+        },
+        "url": "https://t.co/FSqpXOQBRV",
+        "username": "pysimpom",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

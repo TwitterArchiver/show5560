@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2123365668699447779",
+    "created_at": "2026-11-20T07:18:21.000Z",
+    "display_text_range": [
+      11,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T08:18:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123677311933329548"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1521542833072660484",
+          "start": 0,
+          "username": "yuric_ori"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123677311933329548",
+    "in_reply_to_user_id": "1521542833072660484",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123365668699447779",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuric_ori 这钱确实该她赚\n这能接受的了我是真佩服的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1028,
+        "media_key": "3_2123350664780914688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXeoLfvbIAATdtK.jpg",
+        "width": 1249
+      },
+      {
+        "height": 656,
+        "media_key": "16_2123350664772558848",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXeoLftboAAveDu.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXeoLftboAAveDu.mp4"
+          }
+        ],
+        "width": 460
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2123365668699447779",
+        "created_at": "2026-11-20T07:18:21.000Z",
+        "display_text_range": [
+          11,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:18:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123677311933329548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1521542833072660484",
+              "start": 0,
+              "username": "yuric_ori"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123677311933329548",
+        "in_reply_to_user_id": "1521542833072660484",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123365668699447779",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuric_ori 这钱确实该她赚\n这能接受的了我是真佩服的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123350664780914688",
+            "16_2123350664772558848"
+          ]
+        },
+        "author_id": "1521542833072660484",
+        "conversation_id": "2123365668699447779",
+        "created_at": "2026-11-19T10:40:00.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T11:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123365668699447779"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wkK4NvgTpz",
+              "end": 51,
+              "expanded_url": "https://x.com/yuric_ori/status/2123365668699447779/photo/1",
+              "media_key": "3_2123350664780914688",
+              "start": 28,
+              "url": "https://t.co/wkK4NvgTpz"
+            },
+            {
+              "display_url": "pic.x.com/wkK4NvgTpz",
+              "end": 51,
+              "expanded_url": "https://x.com/yuric_ori/status/2123365668699447779/photo/2",
+              "media_key": "16_2123350664772558848",
+              "start": 28,
+              "url": "https://t.co/wkK4NvgTpz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123365668699447779",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123350664780914688"
+          },
+          {
+            "media_key": "16_2123350664772558848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 413,
+          "impression_count": 1094833,
+          "like_count": 3731,
+          "quote_count": 32,
+          "reply_count": 220,
+          "retweet_count": 84
+        },
+        "reply_settings": "everyone",
+        "text": "这钱真该她赚，每天看着一块猪头肉，时不时还要被肉蛋冲击 https://t.co/wkK4NvgTpz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123677311933329548",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10644,
+          "following_count": 1728,
+          "like_count": 41600,
+          "listed_count": 21,
+          "media_count": 5738,
+          "tweet_count": 20463
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-03T17:31:11.000Z",
+        "description": "沃叫欲礼 | 梗图趣事 | 文案收集者 | fufu死忠粉 |",
+        "id": "1521542833072660484",
+        "is_identity_verified": false,
+        "location": "地球Online",
+        "most_recent_tweet_id": "2123671910756327536",
+        "name": "欲礼",
+        "pinned_tweet_id": "2104053346407788755",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1521542833072660484/1788852171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098271914645164032/eaw5aYid_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5136,
+          "following_count": 2022,
+          "like_count": 1008,
+          "listed_count": 6,
+          "media_count": 521,
+          "tweet_count": 1517
+        },
+        "url": "",
+        "username": "yuric_ori",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

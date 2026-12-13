@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2111596367353459153",
+    "created_at": "2026-10-18T04:47:55.000Z",
+    "display_text_range": [
+      14,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T05:47:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111680653985272193"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1729674539884584960",
+          "start": 0,
+          "username": "lzd412476732"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111680653985272193",
+    "in_reply_to_user_id": "1729674539884584960",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111612591130968511",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lzd412476732 只能说昆山这地方有点说法的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2111596367353459153",
+        "created_at": "2026-10-18T04:47:55.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:47:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111680653985272193"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1729674539884584960",
+              "start": 0,
+              "username": "lzd412476732"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111680653985272193",
+        "in_reply_to_user_id": "1729674539884584960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111612591130968511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lzd412476732 只能说昆山这地方有点说法的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1729674539884584960",
+        "conversation_id": "2111596367353459153",
+        "created_at": "2026-10-18T00:17:28.000Z",
+        "display_text_range": [
+          10,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T01:17:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111612591130968511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111612591130968511",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111596367353459153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 30块钱干6个小时，来回路上再搭2小时，这价码雇主是真敢开。骑车送众包一单还几块钱呢，零工干一天不如人家跑两趟。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111680653985272193",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2099139285387563380",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9142,
+          "following_count": 1723,
+          "like_count": 39848,
+          "listed_count": 21,
+          "media_count": 4529,
+          "tweet_count": 18454
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-29T01:32:21.000Z",
+        "description": "Engineer & Entrepreneur | Shenzhen, China \nWater Treatment & Semiconductor Industry\nSharing thoughts on AI, technology, life & everything interesting.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "anlisiwt.com",
+                "end": 23,
+                "expanded_url": "http://www.anlisiwt.com",
+                "start": 0,
+                "url": "https://t.co/7ay3JJ8XXv"
+              }
+            ]
+          }
+        },
+        "id": "1729674539884584960",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2111680584796037403",
+        "name": "zhendongLiu（互关Back）",
+        "pinned_tweet_id": "2111027919690805423",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098770720121856000/TL1P0GQn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3275,
+          "following_count": 3232,
+          "like_count": 2739,
+          "listed_count": 1,
+          "media_count": 44,
+          "tweet_count": 5069
+        },
+        "url": "https://t.co/7ay3JJ8XXv",
+        "username": "lzd412476732",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2113500091407618166",
+    "created_at": "2026-10-23T12:02:39.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T13:02:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113601996460790163"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1022676653376512001",
+          "start": 0,
+          "username": "yangjoker1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113601996460790163",
+    "in_reply_to_user_id": "1022676653376512001",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113594542641533086",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yangjoker1 你是个（？）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2113500091407618166",
+        "created_at": "2026-10-23T12:02:39.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:02:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113601996460790163"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1022676653376512001",
+              "start": 0,
+              "username": "yangjoker1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113601996460790163",
+        "in_reply_to_user_id": "1022676653376512001",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113594542641533086",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yangjoker1 你是个（？）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1022676653376512001",
+        "conversation_id": "2113500091407618166",
+        "created_at": "2026-10-23T11:33:02.000Z",
+        "display_text_range": [
+          10,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113594542641533086"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113594542641533086",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 210,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113500091407618166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 全体目光向我看齐"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113601996460790163",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9654,
+          "following_count": 1728,
+          "like_count": 40267,
+          "listed_count": 21,
+          "media_count": 4727,
+          "tweet_count": 18844
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-27T02:54:49.000Z",
+        "description": "放下助人情节🫡\n尊重他人命运🙏",
+        "id": "1022676653376512001",
+        "is_identity_verified": false,
+        "location": "Estados Unidos Mexicanos",
+        "most_recent_tweet_id": "2113594756270108689",
+        "name": "Bob Chan",
+        "pinned_tweet_id": "1911786080485122093",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1022676653376512001/1716656646",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079101122078466049/wdM9LZQC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 608,
+          "following_count": 506,
+          "like_count": 125925,
+          "listed_count": 5,
+          "media_count": 394,
+          "tweet_count": 21200
+        },
+        "url": "",
+        "username": "yangjoker1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121297618815029248"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2121508933676441846",
+    "created_at": "2026-11-14T07:42:00.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T08:42:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121508933676441846"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/snHtkVJNfW",
+          "end": 31,
+          "expanded_url": "https://x.com/show5560/status/2121508933676441846/video/1",
+          "media_key": "13_2121297618815029248",
+          "start": 8,
+          "url": "https://t.co/snHtkVJNfW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121508933676441846",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121297618815029248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "真是会做买卖啊 https://t.co/snHtkVJNfW"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4166,
+        "height": 1920,
+        "media_key": "13_2121297618815029248",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121297618815029248/img/EB4oyRDIjM_CXD7E.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121297618815029248/vid/avc1/320x568/hnRfGR8zaXTS7X0k.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121297618815029248/vid/avc1/480x852/RPVvcXTRKYgEQBKW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121297618815029248/pl/yFQ6qRJP6-oK6HCm.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121297618815029248/vid/avc1/720x1280/ITf02TwFHWH_RysO.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121297618815029248/vid/avc1/1080x1920/EV0qxXck78xmcfuc.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121297618815029248"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2121508933676441846",
+        "created_at": "2026-11-14T07:42:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T08:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121508933676441846"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/snHtkVJNfW",
+              "end": 31,
+              "expanded_url": "https://x.com/show5560/status/2121508933676441846/video/1",
+              "media_key": "13_2121297618815029248",
+              "start": 8,
+              "url": "https://t.co/snHtkVJNfW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121508933676441846",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121297618815029248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真是会做买卖啊 https://t.co/snHtkVJNfW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121508933676441846",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10392,
+          "following_count": 1734,
+          "like_count": 41239,
+          "listed_count": 21,
+          "media_count": 5538,
+          "tweet_count": 20115
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

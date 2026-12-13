@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120939937000497152",
+        "3_2120939968088739840",
+        "3_2120939994382811136",
+        "3_2120940011831070720"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121170453591130412",
+    "created_at": "2026-11-13T09:17:00.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T10:17:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121170453591130412"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EtM4kH6XkU",
+          "end": 48,
+          "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/1",
+          "media_key": "3_2120939937000497152",
+          "start": 25,
+          "url": "https://t.co/EtM4kH6XkU"
+        },
+        {
+          "display_url": "pic.x.com/EtM4kH6XkU",
+          "end": 48,
+          "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/2",
+          "media_key": "3_2120939968088739840",
+          "start": 25,
+          "url": "https://t.co/EtM4kH6XkU"
+        },
+        {
+          "display_url": "pic.x.com/EtM4kH6XkU",
+          "end": 48,
+          "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/3",
+          "media_key": "3_2120939994382811136",
+          "start": 25,
+          "url": "https://t.co/EtM4kH6XkU"
+        },
+        {
+          "display_url": "pic.x.com/EtM4kH6XkU",
+          "end": 48,
+          "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/4",
+          "media_key": "3_2120940011831070720",
+          "start": 25,
+          "url": "https://t.co/EtM4kH6XkU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121170453591130412",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120939937000497152"
+      },
+      {
+        "media_key": "3_2120939968088739840"
+      },
+      {
+        "media_key": "3_2120939994382811136"
+      },
+      {
+        "media_key": "3_2120940011831070720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "当我给朋友讲冷笑话之后，她说我把撤旦挤下去了（） https://t.co/EtM4kH6XkU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1826,
+        "media_key": "3_2120939937000497152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8Xoq7aoAAkyDL.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1730,
+        "media_key": "3_2120939968088739840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8XqevbkAATUAq.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1499,
+        "media_key": "3_2120939994382811136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8XsAsbQAAt0yY.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1588,
+        "media_key": "3_2120940011831070720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8XtBsakAA7uio.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120939937000497152",
+            "3_2120939968088739840",
+            "3_2120939994382811136",
+            "3_2120940011831070720"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121170453591130412",
+        "created_at": "2026-11-13T09:17:00.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T10:17:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121170453591130412"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EtM4kH6XkU",
+              "end": 48,
+              "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/1",
+              "media_key": "3_2120939937000497152",
+              "start": 25,
+              "url": "https://t.co/EtM4kH6XkU"
+            },
+            {
+              "display_url": "pic.x.com/EtM4kH6XkU",
+              "end": 48,
+              "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/2",
+              "media_key": "3_2120939968088739840",
+              "start": 25,
+              "url": "https://t.co/EtM4kH6XkU"
+            },
+            {
+              "display_url": "pic.x.com/EtM4kH6XkU",
+              "end": 48,
+              "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/3",
+              "media_key": "3_2120939994382811136",
+              "start": 25,
+              "url": "https://t.co/EtM4kH6XkU"
+            },
+            {
+              "display_url": "pic.x.com/EtM4kH6XkU",
+              "end": 48,
+              "expanded_url": "https://x.com/show5560/status/2121170453591130412/photo/4",
+              "media_key": "3_2120940011831070720",
+              "start": 25,
+              "url": "https://t.co/EtM4kH6XkU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121170453591130412",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120939937000497152"
+          },
+          {
+            "media_key": "3_2120939968088739840"
+          },
+          {
+            "media_key": "3_2120939994382811136"
+          },
+          {
+            "media_key": "3_2120940011831070720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "当我给朋友讲冷笑话之后，她说我把撤旦挤下去了（） https://t.co/EtM4kH6XkU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121170453591130412",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10397,
+          "following_count": 1733,
+          "like_count": 41181,
+          "listed_count": 21,
+          "media_count": 5502,
+          "tweet_count": 20047
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

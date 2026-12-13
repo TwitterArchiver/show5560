@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130686872158625793"
+      ]
+    },
+    "author_id": "1465701247021838341",
+    "conversation_id": "2130875905392472267",
+    "created_at": "2026-12-10T04:03:00.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T05:03:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130875905392472267"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ycnXr0gMjV",
+          "end": 37,
+          "expanded_url": "https://x.com/show5560/status/2130875905392472267/photo/1",
+          "media_key": "3_2130686872158625793",
+          "start": 14,
+          "url": "https://t.co/ycnXr0gMjV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130875905392472267",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130686872158625793"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "极简主义\n注:这是三峡大坝 https://t.co/ycnXr0gMjV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 958,
+        "media_key": "3_2130686872158625793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZG4a96aYAEdfCH.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130686872158625793"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2130875905392472267",
+        "created_at": "2026-12-10T04:03:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T05:03:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130875905392472267"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ycnXr0gMjV",
+              "end": 37,
+              "expanded_url": "https://x.com/show5560/status/2130875905392472267/photo/1",
+              "media_key": "3_2130686872158625793",
+              "start": 14,
+              "url": "https://t.co/ycnXr0gMjV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130875905392472267",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130686872158625793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "极简主义\n注:这是三峡大坝 https://t.co/ycnXr0gMjV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130875905392472267",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2129782318026141748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11479,
+          "following_count": 1717,
+          "like_count": 42131,
+          "listed_count": 21,
+          "media_count": 6015,
+          "tweet_count": 21114
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2114510569793630431",
+    "created_at": "2026-10-26T05:45:11.000Z",
+    "display_text_range": [
+      13,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T06:45:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114594166936387786"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "944214801143685120",
+          "start": 0,
+          "username": "stayonelive"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114594166936387786",
+    "in_reply_to_user_id": "944214801143685120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114510948744806702",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@stayonelive 不知道诶~~~\n可能是你赚大发了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2114510569793630431",
+        "created_at": "2026-10-26T05:45:11.000Z",
+        "display_text_range": [
+          13,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:45:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114594166936387786"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "944214801143685120",
+              "start": 0,
+              "username": "stayonelive"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114594166936387786",
+        "in_reply_to_user_id": "944214801143685120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114510948744806702",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@stayonelive 不知道诶~~~\n可能是你赚大发了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "944214801143685120",
+        "conversation_id": "2114510569793630431",
+        "created_at": "2026-10-26T00:14:30.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114510948744806702"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1465701247021838341",
+              "start": 0,
+              "username": "show5560"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114510948744806702",
+        "in_reply_to_user_id": "1465701247021838341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 310,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114510569793630431",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@show5560 老师老师，拜完后我的账户怎么绿绿的？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114594166936387786",
+        "name": "沐安ねこ",
+        "pinned_tweet_id": "2112068427565445538",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9690,
+          "following_count": 1725,
+          "like_count": 40392,
+          "listed_count": 20,
+          "media_count": 4837,
+          "tweet_count": 19013
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-22T14:35:26.000Z",
+        "description": "一个四处游荡的幽灵，地球online玩家\n平时大概会分享一些感悟orAI产出的作品\nintj/想加好友请私信",
+        "id": "944214801143685120",
+        "is_identity_verified": false,
+        "location": "广州",
+        "most_recent_tweet_id": "2114593457704710459",
+        "name": "一只狗",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/944214801143685120/1617883811",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109657797483012097/oBFRFyXO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1004,
+          "following_count": 627,
+          "like_count": 27030,
+          "listed_count": 6,
+          "media_count": 235,
+          "tweet_count": 8447
+        },
+        "url": "",
+        "username": "stayonelive",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

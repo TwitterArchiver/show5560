@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1465701247021838341",
+    "conversation_id": "2124663785009172488",
+    "created_at": "2026-11-23T15:20:17.000Z",
+    "display_text_range": [
+      9,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T16:20:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124885758431600834"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1348522892879917056",
+          "start": 0,
+          "username": "Rod_Vos"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124885758431600834",
+    "in_reply_to_user_id": "1348522892879917056",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124663785009172488",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rod_Vos 别这么说别这么说😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 83712,
+        "height": 720,
+        "media_key": "13_2124663696278667264",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124663696278667264/img/swUeWRjAVRyhKpWf.jpg",
+        "public_metrics": {
+          "view_count": 327310
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124663696278667264/vid/avc1/480x270/nncsjHVLTvy5v-3O.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124663696278667264/vid/avc1/640x360/UevgrEGNoX0JeFu7.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124663696278667264/vid/avc1/1280x720/Wd5SkXosEBOqE40t.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124663696278667264/pl/DKj3UIMrKPfjuBbQ.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1465701247021838341",
+        "conversation_id": "2124663785009172488",
+        "created_at": "2026-11-23T15:20:17.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124885758431600834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1348522892879917056",
+              "start": 0,
+              "username": "Rod_Vos"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124885758431600834",
+        "in_reply_to_user_id": "1348522892879917056",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124663785009172488",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rod_Vos 别这么说别这么说😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124663696278667264"
+          ]
+        },
+        "author_id": "1348522892879917056",
+        "conversation_id": "2124663785009172488",
+        "created_at": "2026-11-23T00:38:15.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T01:38:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124663785009172488"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 14,
+              "tag": "生徒会にも穴はある"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gEwHgSYcDp",
+              "end": 48,
+              "expanded_url": "https://x.com/Rod_Vos/status/2124663785009172488/video/1",
+              "media_key": "13_2124663696278667264",
+              "start": 25,
+              "url": "https://t.co/gEwHgSYcDp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124663785009172488",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2124663696278667264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2915,
+          "impression_count": 747777,
+          "like_count": 8615,
+          "quote_count": 35,
+          "reply_count": 28,
+          "retweet_count": 392
+        },
+        "reply_settings": "everyone",
+        "text": "一生のトラウマになるぞ。\n\n#生徒会にも穴はある https://t.co/gEwHgSYcDp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124885758431600834",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10716,
+          "following_count": 1725,
+          "like_count": 41824,
+          "listed_count": 21,
+          "media_count": 5840,
+          "tweet_count": 20644
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-11T06:51:42.000Z",
+        "description": "人間は、自らの最期の息を迎える瞬間まで、真に何かを理解することも、真に何かを感じることもないのだろう。\n🎮 Game tops, guides & memes 🗿 #Gaming #anime\nSpeak to me as you wish.\nどんな言葉でも構わない。僕は君の友達だから。",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 89,
+                "start": 82,
+                "tag": "Gaming"
+              },
+              {
+                "end": 96,
+                "start": 90,
+                "tag": "anime"
+              }
+            ]
+          }
+        },
+        "id": "1348522892879917056",
+        "is_identity_verified": false,
+        "location": "地球上で",
+        "most_recent_tweet_id": "2124663785009172488",
+        "name": "RodKairo",
+        "pinned_tweet_id": "2045008402229678445",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1348522892879917056/1791847767",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120841126772871169/HY_9JPLH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 615,
+          "like_count": 19933,
+          "listed_count": 0,
+          "media_count": 4299,
+          "tweet_count": 8038
+        },
+        "url": "",
+        "username": "Rod_Vos",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
